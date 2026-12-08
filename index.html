@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MOU — Women's Beauty, Nails &amp; Spa Atelier</title>
+  <meta name="description" content="MOU Beauty & Nail Atelier — A serene women-only sanctuary for Russian gel manicures, rose-milk spa pedicures, hair styling & balayage, glowing facials, brows, waxing, and bridal artistry." />
+
+  <!-- Editorial Luxury Typography (Chérie & Boutique Salon Inspired) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Announcement Strip -->
+  <div class="announcement-bar" role="region" aria-label="Salon hours and welcome offer">
+    <span id="announcementText">Open Tuesday – Sunday, 10:00 AM – 8:00 PM · Complimentary Artisanal Tea · 15% Off Your First Visit</span>
+    <button type="button" data-open-booking>Book Now</button>
+  </div>
+
+  <!-- Sticky Editorial Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <nav class="nav-group nav-group--left" aria-label="Primary left navigation">
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#menu" class="nav-link">Menu &amp; Prices</a>
+        <a href="#packages" class="nav-link">Packages</a>
+      </nav>
+
+      <button class="mobile-toggle" id="mobileMenuOpen" aria-label="Open menu" aria-controls="mobileDrawer" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <line x1="3" y1="7" x2="21" y2="7"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="17" x2="15" y2="17"></line>
+        </svg>
+      </button>
+
+      <a href="#top" class="brand-mark" aria-label="MOU Beauty & Nail Atelier Home">
+        <span class="brand-mark__name" id="headerBrandName">MOU</span>
+        <span class="brand-mark__sub" id="headerBrandSub">BEAUTY &amp; NAIL ATELIER</span>
+      </a>
+
+      <div class="nav-group nav-group--right">
+        <a href="#story" class="nav-link">Our Story</a>
+        <a href="#artists" class="nav-link">Artists</a>
+        <a href="#gallery" class="nav-link">Lookbook</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <button type="button" class="btn btn--primary btn--sm header-book-btn" data-open-booking>
+          <span>Book Now</span>
+          <span class="header-book-count" id="headerBagCount" hidden>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-Out Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__backdrop" id="mobileDrawerBackdrop"></div>
+    <div class="mobile-drawer__panel" role="dialog" aria-label="Mobile navigation">
+      <div class="mobile-drawer__top">
+        <div class="brand-mark" style="align-items: flex-start; text-align: left;">
+          <span class="brand-mark__name" style="padding-left:0; font-size:1.55rem;">MOU</span>
+          <span class="brand-mark__sub" style="padding-left:0;">BEAUTY &amp; NAIL ATELIER</span>
+        </div>
+        <button type="button" class="modal__close" id="mobileMenuClose" aria-label="Close navigation">&times;</button>
+      </div>
+
+      <nav class="mobile-drawer__links" aria-label="Mobile menu links">
+        <a href="#services" data-close-drawer>Services</a>
+        <a href="#menu" data-close-drawer>Menu &amp; Prices</a>
+        <a href="#packages" data-close-drawer>Ritual Packages</a>
+        <a href="#story" data-close-drawer>Our Story</a>
+        <a href="#artists" data-close-drawer>Meet Our Artists</a>
+        <a href="#gallery" data-close-drawer>Lookbook</a>
+        <a href="#contact" data-close-drawer>Visit &amp; Contact</a>
+      </nav>
+
+      <div class="mobile-drawer__footer">
+        <button type="button" class="btn btn--primary" data-open-booking data-close-drawer>Book Appointment</button>
+        <p class="mobile-drawer__meta" id="drawerContactMeta">Tue–Sun · Women-Only Sanctuary</p>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- 1. Editorial Split Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow">Women's Beauty · Nails · Spa Sanctuary</div>
+          <h1 class="display-title hero-title">
+            Always Make Room for a Little <em>Beauty</em> in Your Life
+          </h1>
+          <p class="hero-lead">
+            From precision Russian gel manicures and rose-milk spa pedicures to luminous blowouts,
+            gua sha glow facials, gentle waxing, and soft-glam bridal artistry—thoughtfully crafted
+            in an unhurried space exclusively for women.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn--primary" data-open-booking>Book an Appointment</button>
+            <a href="#menu" class="btn btn--outline">View Service Menu</a>
+          </div>
+
+          <div class="hero-trust">
+            <div>
+              <div class="hero-trust__value">4.9 ★</div>
+              <div class="hero-trust__label">600+ Happy Guests</div>
+            </div>
+            <div>
+              <div class="hero-trust__value">100%</div>
+              <div class="hero-trust__label">Autoclave Sterilized</div>
+            </div>
+            <div>
+              <div class="hero-trust__value">Women-Only</div>
+              <div class="hero-trust__label">Private &amp; Calm Suites</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-arch-frame">
+            <img src="assets/images/hero-main.jpg" alt="Radiant woman enjoying serene luxury beauty care at MOU Atelier" loading="eager" />
+          </div>
+          <div class="hero-caption-card">
+            <div class="hero-caption-card__kicker">Signature Experience</div>
+            <div class="hero-caption-card__title">Nails, Pedicure, Hair &amp; Skin Under One Roof</div>
+            <div class="hero-caption-card__meta">Complimentary hibiscus tea with every visit</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Editorial Marquee Strip -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item">Russian Gel Manicures</span><span class="marquee-dot">✦</span>
+        <span class="marquee-item">Rose &amp; Milk Spa Pedicures</span><span class="marquee-dot">✦</span>
+        <span class="marquee-item">BIAB &amp; Soft-Gel Extensions</span><span class="marquee-dot">✦</span>
+        <span class="marquee-item">Silk Blowouts &amp; Balayage</span><span class="marquee-dot">✦</span>
+        <span class="marquee-item">Hydra-Glass Facials</span><span class="marquee-dot">✦</span>
+        <span class="marquee-item">Brow Lamination &amp; Lash Lifts</span><span class="marquee-dot">✦</span>
+        <span class="marquee-item">Italian Rica Waxing</span><span class="marquee-dot">✦</span>
+        <span class="marquee-item">Bridal Airbrush Atelier</span><span class="marquee-dot">✦</span>
+        <!-- Duplicate for seamless infinite scroll -->
+        <span class="marquee-item">Russian Gel Manicures</span><span class="marquee-dot">✦</span>
+        <span class="marquee-item">Rose &amp; Milk Spa Pedicures</span><span class="marquee-dot">✦</span>
+        <span class="marquee-item">BIAB &amp; Soft-Gel Extensions</span><span class="marquee-dot">✦</span>
+        <span class="marquee-item">Silk Blowouts &amp; Balayage</span><span class="marquee-dot">✦</span>
+        <span class="marquee-item">Hydra-Glass Facials</span><span class="marquee-dot">✦</span>
+        <span class="marquee-item">Brow Lamination &amp; Lash Lifts</span><span class="marquee-dot">✦</span>
+        <span class="marquee-item">Italian Rica Waxing</span><span class="marquee-dot">✦</span>
+        <span class="marquee-item">Bridal Airbrush Atelier</span><span class="marquee-dot">✦</span>
+      </div>
+    </div>
+
+    <!-- 3. Signature Worlds / Service Categories Showcase -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <div class="eyebrow">What We Offer</div>
+          <h2 class="display-title">Head-to-Toe <em>Beauty Rituals</em></h2>
+          <p>
+            Every treatment is performed with clean luxury formulas, sealed sterile tools, and unhurried artistry.
+            Select a world below to explore treatments and pricing.
+          </p>
+        </div>
+
+        <div class="worlds-grid" id="worldsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 4. Interactive Tabbed Service Menu & Transparent Pricing -->
+    <section class="section section--blush" id="menu">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <div class="eyebrow">The Service Menu</div>
+          <h2 class="display-title">Treatments &amp; <em>Pricing</em></h2>
+          <p>
+            Build your own pamper day by adding treatments to your bag, or tap Book next to any individual service.
+          </p>
+        </div>
+
+        <div class="menu-sheet reveal">
+          <div class="menu-controls">
+            <div class="menu-tabs" id="menuTabs" role="tablist" aria-label="Service menu categories"></div>
+            <div class="menu-search">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input type="search" id="menuSearchInput" placeholder="Search manicure, pedicure, keratin, wax..." aria-label="Search treatments" />
+            </div>
+          </div>
+
+          <div id="menuContent" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Editorial "Our Story" & Sanctuary Philosophy -->
+    <section class="section" id="story">
+      <div class="container story-grid">
+        <div class="story-media reveal">
+          <div class="story-media__main">
+            <img src="assets/images/studio-interior.jpg" alt="Sunlit serene interior of MOU Beauty & Nail Atelier" loading="lazy" />
+          </div>
+          <div class="story-media__inset">
+            <img src="assets/images/gallery-2.jpg" alt="Botanical spa oils, towels and rose skincare rituals" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="story-content reveal">
+          <div class="eyebrow">Our Philosophy</div>
+          <h2 class="display-title">A Quiet Sanctuary Created Exclusively for <em>Women</em></h2>
+          <p>
+            MOU was born from a simple wish: to replace noisy, rushed salon visits with a luminous space
+            where every woman—whether stopping in for a 15-minute brow sculpt, a weekly blowout, or a
+            three-hour bridal nail and pedicure ritual—feels genuinely cared for.
+          </p>
+          <p>
+            From the moment warm herbal tea is placed in your hand, our certified female artists pair
+            world-class international formulas with strict clinical hygiene so you leave feeling polished,
+            restored, and effortlessly yourself.
+          </p>
+
+          <div class="story-pillars">
+            <div class="pillar-item">
+              <span class="pillar-item__num">01</span>
+              <div>
+                <h3 class="pillar-item__title">Hospital-Grade Sterilization</h3>
+                <p class="pillar-item__text">Every manicure and pedicure steel instrument is autoclave-sterilized and unsealed fresh at your chair.</p>
+              </div>
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-item__num">02</span>
+              <div>
+                <h3 class="pillar-item__title">Clean Luxury Formulations</h3>
+                <p class="pillar-item__text">HEMA-free Japanese &amp; European gels, ammonia-free hair glosses, Olaplex, Dermalogica, and Italian Rica waxes.</p>
+              </div>
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-item__num">03</span>
+              <div>
+                <h3 class="pillar-item__title">Unhurried One-on-One Craft</h3>
+                <p class="pillar-item__text">Thoughtful consultations before every cut, shade, or facial—never double-booked, never rushed.</p>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" class="btn btn--primary" data-open-booking>Reserve Your Visit</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Curated Ritual Packages & Gift Cards (Dark Espresso Band) -->
+    <section class="section section--espresso" id="packages">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <div class="eyebrow">Curated Bundles</div>
+          <h2 class="display-title">Signature Ritual <em>Packages</em></h2>
+          <p>
+            Thoughtfully paired combinations designed for effortless self-care days, weekend refreshes, and bridal prep.
+          </p>
+        </div>
+
+        <div class="packages-grid" id="packagesGrid"></div>
+
+        <div class="gift-banner reveal">
+          <div class="gift-banner__copy">
+            <div class="eyebrow" style="margin-bottom: 10px;">MOU Gift Vouchers</div>
+            <h3>Gift a Moment of Calm &amp; Radiance</h3>
+            <p>
+              Celebrate birthdays, anniversaries, bridesmaids, or Mother's Day with bespoke printed satin envelopes
+              or instant digital vouchers starting from <span id="giftMinPrice">₹1,500</span>.
+            </p>
+          </div>
+          <button type="button" class="btn btn--gold" id="requestGiftCardBtn">Order a Gift Voucher</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Meet Our Artists / Specialists -->
+    <section class="section" id="artists">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <div class="eyebrow">Meet Our Artists</div>
+          <h2 class="display-title">Warm Hands, <em>Master Craft</em></h2>
+          <p>
+            Our senior specialists train continually in modern nail architecture, clean skin therapy,
+            and dimensional hair color so your beauty is always in trusted hands.
+          </p>
+        </div>
+
+        <div class="stylists-grid" id="stylistsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 8. Editorial Lookbook / Instagram Showcase -->
+    <section class="section" id="gallery" style="padding-top: 0;">
+      <div class="container">
+        <div class="lookbook-top reveal">
+          <div class="section-header">
+            <div class="eyebrow">Fresh From The Chair</div>
+            <h2 class="display-title">The Atelier <em>Lookbook</em></h2>
+          </div>
+          <a href="#contact" class="btn btn--outline btn--sm" id="instagramFollowLink">Follow @mou.atelier</a>
+        </div>
+
+        <div class="lookbook-grid" id="lookbookGrid"></div>
+      </div>
+    </section>
+
+    <!-- 9. Client Reviews & FAQ Accordion -->
+    <section class="section section--blush" id="reviews">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <div class="eyebrow">Guest Love</div>
+          <h2 class="display-title">Words From Our <em>Clients</em></h2>
+        </div>
+
+        <div class="testimonials-grid" id="testimonialsGrid"></div>
+
+        <div class="faq-layout reveal" id="faq">
+          <div>
+            <div class="eyebrow">Good to Know</div>
+            <h2 class="display-title" style="font-size: clamp(2rem, 3.5vw, 3rem); margin-bottom: 14px;">
+              Frequently Asked <em>Questions</em>
+            </h2>
+            <p style="color: var(--ink-secondary); font-weight: 300; margin-bottom: 24px;">
+              First time visiting MOU? Here is everything you need to know about our hygiene protocols,
+              gel longevity, bridal consultations, and bookings.
+            </p>
+            <a href="#contact" class="btn btn--outline btn--sm">Ask Us Directly</a>
+          </div>
+
+          <div class="faq-list" id="faqList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Visit Us, Hours & Contact Inquiry Form -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">Visit The Salon</div>
+          <h2 class="display-title">We Would Love to <em>Welcome You</em></h2>
+          <p>Drop in for a quiet hour of pampering, book instantly online, or send us a note for bridal and group bookings.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="visit-card reveal">
+            <div class="visit-block">
+              <div class="visit-block__label">Salon Address</div>
+              <div class="visit-block__big" id="contactAddress"></div>
+              <p class="visit-block__sub" id="contactLandmark"></p>
+            </div>
+
+            <div class="visit-block">
+              <div class="visit-block__label">Opening Hours</div>
+              <div class="hours-list" id="contactHours"></div>
+            </div>
+
+            <div class="visit-block">
+              <div class="visit-block__label">Direct Concierge</div>
+              <div class="visit-block__big" id="contactPhone"></div>
+              <p class="visit-block__sub" id="contactEmail"></p>
+              <div class="visit-direct-actions">
+                <a href="#" class="btn btn--primary btn--sm" id="contactWhatsAppBtn" target="_blank" rel="noopener">WhatsApp Salon</a>
+                <button type="button" class="btn btn--outline btn--sm" data-open-booking>Book Online</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="inquiry-card reveal">
+            <h3>Send Us a Message</h3>
+            <p>Questions about bridal packages, custom nail art references, gift vouchers, or private party bookings? Write to us anytime.</p>
+
+            <form id="inquiryForm" novalidate>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="inqFirstName">First Name *</label>
+                  <input type="text" id="inqFirstName" name="firstName" required placeholder="Anjali" />
+                </div>
+                <div class="form-field">
+                  <label for="inqLastName">Last Name</label>
+                  <input type="text" id="inqLastName" name="lastName" placeholder="Roy" />
+                </div>
+                <div class="form-field">
+                  <label for="inqPhone">Phone / WhatsApp *</label>
+                  <input type="tel" id="inqPhone" name="phone" required placeholder="+91 98300 00000" />
+                </div>
+                <div class="form-field">
+                  <label for="inqTopic">Topic</label>
+                  <select id="inqTopic" name="topic">
+                    <option value="General Inquiry">General Salon Inquiry</option>
+                    <option value="Nails & Pedicure">Nails, Extensions &amp; Spa Pedicure</option>
+                    <option value="Hair & Color">Hair Cut, Color &amp; Keratin</option>
+                    <option value="Bridal & Party">Bridal / Pre-Bridal Consultation</option>
+                    <option value="Gift Voucher Inquiry">Gift Voucher Order</option>
+                  </select>
+                </div>
+                <div class="form-field form-field--full">
+                  <label for="inqMessage">Your Message *</label>
+                  <textarea id="inqMessage" name="message" required placeholder="Tell us the service, date, or look you have in mind..."></textarea>
+                </div>
+                <div class="form-field form-field--full">
+                  <button type="submit" class="btn btn--primary">Send Inquiry</button>
+                </div>
+              </div>
+              <div class="form-feedback" id="inquiryFeedback" hidden role="status"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Editorial Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#top" class="brand-mark">
+            <span class="brand-mark__name">MOU</span>
+            <span class="brand-mark__sub">BEAUTY &amp; NAIL ATELIER</span>
+          </a>
+          <p>
+            A serene women-only destination for meticulous nail artistry, botanical spa pedicures,
+            modern hair styling, radiant skincare, and timeless bridal beauty.
+          </p>
+          <div class="footer-socials">
+            <a href="#gallery" aria-label="Instagram">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="#contact" id="footerWhatsAppIcon" aria-label="WhatsApp" target="_blank" rel="noopener">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+            </a>
+            <a href="#contact" aria-label="Call Salon" id="footerPhoneIcon">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#menu" data-jump-category="nails">Nails &amp; Gel Art</a></li>
+            <li><a href="#menu" data-jump-category="pedicure">Spa Pedicures</a></li>
+            <li><a href="#menu" data-jump-category="hair">Hair Cut, Color &amp; Spa</a></li>
+            <li><a href="#menu" data-jump-category="facials">Facials &amp; Skin Rituals</a></li>
+            <li><a href="#menu" data-jump-category="brows">Brows, Lashes &amp; Waxing</a></li>
+            <li><a href="#menu" data-jump-category="makeup">Bridal &amp; Party Makeup</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Atelier</h4>
+          <ul>
+            <li><a href="#story">Our Philosophy</a></li>
+            <li><a href="#packages">Ritual Packages</a></li>
+            <li><a href="#artists">Meet Our Artists</a></li>
+            <li><a href="#gallery">Lookbook Gallery</a></li>
+            <li><a href="#faq">Hygiene &amp; FAQs</a></li>
+            <li><a href="#contact">Hours &amp; Location</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Join The Atelier List</h4>
+          <p style="font-size: 0.9rem; font-weight: 300; color: var(--ink-on-dark-muted);">
+            Receive seasonal nail lookbooks, members-only pamper offers, and priority festive booking slots.
+          </p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" id="newsletterEmail" required placeholder="Your email address" aria-label="Email address" />
+            <button type="submit" class="btn btn--gold btn--sm">Join</button>
+          </form>
+          <p class="newsletter-note" id="newsletterNote" role="status"></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="footerYear">2026</span> MOU Beauty &amp; Nail Atelier. All rights reserved.</span>
+        <span>Exclusively for Women · Crafted with Care</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Treatment Bag Summary Bar -->
+  <div class="floating-bag" id="floatingBag" aria-live="polite">
+    <div class="floating-bag__summary">
+      <span class="floating-bag__count" id="floatingBagCount">0 Treatments Selected</span>
+      <span class="floating-bag__total" id="floatingBagTotal">₹0 · 0 min</span>
+    </div>
+    <div class="floating-bag__actions">
+      <button type="button" class="floating-bag__clear" id="clearBagBtn">Clear</button>
+      <button type="button" class="btn btn--gold btn--sm" data-open-booking>Continue to Book</button>
+    </div>
+  </div>
+
+  <!-- Interactive Multi-Step Appointment Booking Modal -->
+  <div class="modal" id="bookingModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+      <div class="modal__header">
+        <div>
+          <div class="eyebrow" style="margin-bottom: 4px;">Online Concierge</div>
+          <h3 id="bookingModalTitle">Reserve Your Appointment</h3>
+        </div>
+        <button type="button" class="modal__close" data-close-modal aria-label="Close booking dialog">&times;</button>
+      </div>
+
+      <div class="booking-steps" id="bookingStepIndicator">
+        <div class="booking-step-pill is-active" data-step-pill="1">1. Treatments</div>
+        <div class="booking-step-pill" data-step-pill="2">2. Artist &amp; Time</div>
+        <div class="booking-step-pill" data-step-pill="3">3. Your Details</div>
+      </div>
+
+      <div class="modal__body" id="bookingModalBody"></div>
+
+      <div class="modal__footer" id="bookingModalFooter">
+        <div class="modal-totals">
+          <span class="modal-totals__sub" id="modalTotalDuration">Select at least 1 treatment</span>
+          <span class="modal-totals__price" id="modalTotalPrice">₹0</span>
+        </div>
+        <div class="modal-footer-btns">
+          <button type="button" class="btn btn--outline btn--sm" id="bookingBackBtn" hidden>Back</button>
+          <button type="button" class="btn btn--primary btn--sm" id="bookingNextBtn">Next Step</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lookbook Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Lookbook photo preview">
+    <button type="button" class="lightbox__close" id="lightboxClose" aria-label="Close preview">&times;</button>
+    <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Previous photo">&#8249;</button>
+    <figure class="lightbox__figure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption class="lightbox__caption">
+        <span id="lightboxCat"></span>
+        <strong id="lightboxTitle"></strong>
+      </figcaption>
+    </figure>
+    <button type="button" class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Next photo">&#8250;</button>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,80 +1,74 @@
 /**
- * MOU — Women's Beauty & Nail Atelier
+ * Soundarya Ladies Beauty Parlour
  * Centralized editable content configuration.
- * Edit brand info, currency, hours, services, packages, stylists, testimonials, and FAQs here.
+ * Edit brand info, services, packages, stylists, testimonials, and FAQs here.
  */
 window.SALON_DATA = {
   brand: {
-    name: "MOU",
-    subtitle: "BEAUTY & NAIL ATELIER",
-    fullName: "MOU Beauty & Nail Atelier",
-    tagline: "Always Make Room for a Little Beauty in Your Life",
+    name: "Soundarya",
+    subtitle: "Ladies Beauty Parlour",
+    fullName: "Soundarya Ladies Beauty Parlour",
+    tagline: "Where Every Woman Feels Beautiful",
     currency: "₹",
     phoneDisplay: "+91 98300 00000",
     phoneHref: "+919830000000",
     whatsappNumber: "919830000000",
-    email: "hello@mouatelier.in",
-    instagramHandle: "@mou.atelier",
-    addressLine1: "42 Park Mansion, 2nd Floor",
-    addressLine2: "South Avenue, Kolkata — 700029",
-    landmark: "Opposite Botanical Courtyard · Valet & Private Women's Entrance",
+    email: "hello@soundaryaparlour.in",
+    instagramHandle: "@soundarya.parlour",
+    addressLine1: "42 Park Street, 2nd Floor",
+    addressLine2: "Kolkata — 700016",
+    landmark: "Near Park Street Metro · Private Women's Entrance",
     announcement:
-      "Open Tuesday – Sunday, 10:00 AM – 8:00 PM  ·  Complimentary Artisanal Tea  ·  15% Off Your First Visit",
+      "Open Tuesday – Sunday · 10:00 AM – 8:00 PM  ·  Complimentary Tea  ·  15% Off Your First Visit",
     hours: [
       { days: "Tuesday – Friday", time: "10:00 AM – 8:00 PM" },
       { days: "Saturday – Sunday", time: "9:30 AM – 8:30 PM" },
-      { days: "Monday", time: "Closed (Private Bridal Bookings Only)" }
+      { days: "Monday", time: "Closed" }
     ]
   },
 
   categories: [
     {
       id: "nails",
-      name: "Nails & Gel Art",
+      name: "Nails & Nail Art",
       shortName: "Nails",
-      eyebrow: "01 · NAIL BAR",
       image: "assets/images/service-nails.jpg",
-      blurb: "Russian cuticle work, BIAB builder overlays, glossy gel extensions, and minimalist nail artistry."
+      blurb: "Classic manicures, gel polish, extensions, and beautiful nail art."
     },
     {
       id: "pedicure",
-      name: "Spa Pedicure & Foot Care",
+      name: "Pedicure & Foot Care",
       shortName: "Pedicure",
-      eyebrow: "02 · FOOT SANCTUARY",
       image: "assets/images/service-pedicure.jpg",
-      blurb: "Botanical rose-milk soaks, gentle heel resurfacing, warm paraffin therapy, and long-wear polish."
+      blurb: "Relaxing foot soaks, scrub, callus care, and polish finish."
     },
     {
       id: "hair",
-      name: "Hair Styling, Color & Spa",
+      name: "Hair Cut, Color & Spa",
       shortName: "Hair",
-      eyebrow: "03 · HAIR STUDIO",
       image: "assets/images/service-hair.jpg",
-      blurb: "Tailored women's cuts, bouncy silk blowouts, sun-kissed balayage, keratin smoothing, and scalp rituals."
+      blurb: "Cuts, blowouts, color, keratin treatment, and hair spa rituals."
     },
     {
       id: "facials",
-      name: "Facials & Skin Rituals",
-      shortName: "Facials & Skin",
-      eyebrow: "04 · SKIN SUITE",
+      name: "Facials & Skin Care",
+      shortName: "Skin",
       image: "assets/images/service-facial.jpg",
-      blurb: "Hydra-glow infusions, rose-quartz lymphatic sculpting, de-tan brightening, and calm barrier therapy."
+      blurb: "Glow facials, de-tan treatments, and skin care for every budget."
     },
     {
       id: "brows",
-      name: "Brows, Lashes & Waxing",
+      name: "Brows, Threading & Waxing",
       shortName: "Brows & Waxing",
-      eyebrow: "05 · FINISHING TOUCHES",
       image: "assets/images/service-brows-makeup.jpg",
-      blurb: "Feathery brow lamination, keratin lash lifts, precision threading, and ultra-gentle Italian Rica waxing."
+      blurb: "Eyebrow shaping, threading, and gentle waxing services."
     },
     {
       id: "makeup",
-      name: "Bridal & Occasion Makeup",
-      shortName: "Makeup & Bridal",
-      eyebrow: "06 · ATELIER GLAM",
+      name: "Bridal & Party Makeup",
+      shortName: "Makeup",
       image: "assets/images/gallery-3.jpg",
-      blurb: "Soft-glam HD and airbrush makeup, romantic updos, saree draping, and bespoke pre-bridal glow suites."
+      blurb: "Bridal makeup, party looks, and saree draping done right."
     }
   ],
 
@@ -83,328 +77,328 @@ window.SALON_DATA = {
     {
       id: "nail-classic-mani",
       category: "nails",
-      name: "Classic Botanical Manicure",
-      price: 699,
-      duration: 40,
+      name: "Classic Manicure",
+      price: 499,
+      duration: 35,
       badge: "",
-      description: "Nail shaping, warm aromatic soak, gentle cuticle tidy, rose-oil hand massage, and breathable lacquer."
+      description: "Nail shaping, cuticle care, hand massage, and polish."
     },
     {
       id: "nail-gel-mani",
       category: "nails",
-      name: "Signature Russian Gel Manicure",
-      price: 1199,
-      duration: 60,
+      name: "Gel Manicure",
+      price: 899,
+      duration: 50,
       badge: "Popular",
-      description: "Precision dry cuticle work, structured sheer or color gel polish with 3-week mirror-shine longevity."
+      description: "Long-lasting gel polish with mirror shine, lasts 3+ weeks."
     },
     {
       id: "nail-biab",
       category: "nails",
       name: "BIAB Builder Gel Overlay",
-      price: 1599,
-      duration: 75,
+      price: 1299,
+      duration: 70,
       badge: "Signature",
-      description: "Strengthening soak-off builder gel overlay to grow natural nails flawlessly without breakage."
+      description: "Strengthens natural nails, perfect for nail growth."
     },
     {
       id: "nail-extensions",
       category: "nails",
-      name: "Soft-Gel / Acrylic Extensions",
-      price: 2199,
-      duration: 105,
-      badge: "Popular",
-      description: "Custom sculpted length and almond, coffin, or square shape finished with gel color of your choice."
+      name: "Gel/Acrylic Extensions",
+      price: 1799,
+      duration: 90,
+      badge: "",
+      description: "Custom length and shape in almond, coffin, or square."
     },
     {
       id: "nail-art-chrome",
       category: "nails",
-      name: "Glazed Chrome / Micro-French Art",
-      price: 499,
-      duration: 25,
+      name: "Nail Art & Chrome Finish",
+      price: 399,
+      duration: 20,
       badge: "",
-      description: "Add-on minimalist pearl chrome, delicate gold leaf, cat-eye velvet shimmer, or micro-French tips."
+      description: "Chrome, micro-French, gold leaf, or minimalist designs."
     },
     {
       id: "nail-removal",
       category: "nails",
-      name: "Gentle Gel Removal & Keratin Shield",
-      price: 449,
-      duration: 30,
+      name: "Gentle Gel Removal",
+      price: 299,
+      duration: 25,
       badge: "",
-      description: "Damage-free steam/soak removal followed by nail buffing and nourishing peptide cuticle serum."
+      description: "Safe removal with nail strengthening treatment."
     },
 
     // PEDICURE
     {
       id: "pedi-classic",
       category: "pedicure",
-      name: "Classic Clean Spa Pedicure",
-      price: 899,
-      duration: 45,
+      name: "Classic Spa Pedicure",
+      price: 699,
+      duration: 40,
       badge: "",
-      description: "Warm herbal soak, cuticle care, nail grooming, heel buffing, botanical scrub, and polish finish."
+      description: "Warm soak, scrub, cuticle care, and polish."
     },
     {
       id: "pedi-rose-milk",
       category: "pedicure",
-      name: "MOU Rose & Milk Luxury Pedicure",
-      price: 1599,
-      duration: 70,
+      name: "Rose & Milk Luxury Pedicure",
+      price: 1299,
+      duration: 60,
       badge: "Signature",
-      description: "Fresh rose-petal milk soak, pink salt exfoliation, callus smoothing, clay mask, hot-towel wrap, and 15-min foot reflexology."
+      description: "Rose petal soak, exfoliation, mask, and foot massage."
     },
     {
       id: "pedi-gel",
       category: "pedicure",
-      name: "Gel Polish Spa Pedicure",
-      price: 1799,
-      duration: 75,
+      name: "Gel Polish Pedicure",
+      price: 1399,
+      duration: 65,
       badge: "Popular",
-      description: "Full restorative spa pedicure paired with chip-free, instant-dry LED gel color that lasts up to 5 weeks."
+      description: "Spa pedicure with LED gel polish that lasts 4-5 weeks."
     },
     {
       id: "pedi-paraffin",
       category: "pedicure",
-      name: "Warm Paraffin & Heel Repair Ritual",
-      price: 1899,
-      duration: 80,
+      name: "Paraffin Wax Treatment",
+      price: 1499,
+      duration: 70,
       badge: "",
-      description: "Deep thermal peach-paraffin dip designed to intensely hydrate dry soles and soften cracked heels."
+      description: "Deep hydration for dry heels and cracked skin."
     },
 
     // HAIR
     {
       id: "hair-cut-blowout",
       category: "hair",
-      name: "Signature Women's Cut & Blowout",
-      price: 1299,
-      duration: 60,
+      name: "Women's Cut & Blowout",
+      price: 999,
+      duration: 50,
       badge: "Popular",
-      description: "Personal consultation, cleansing scalp massage, precision layered or blunt cut, and bouncy salon finish."
+      description: "Consultation, precision cut, and bouncy blow-dry style."
     },
     {
       id: "hair-silk-blowout",
       category: "hair",
-      name: "Luminous Wash & Silk Blowout",
-      price: 799,
-      duration: 45,
+      name: "Wash & Silk Blowout",
+      price: 599,
+      duration: 40,
       badge: "",
-      description: "Detox wash, moisture mask, heat-protected smooth volume blowout or effortless Parisian soft waves."
+      description: "Cleansing, moisture mask, and smooth blowout style."
     },
     {
       id: "hair-balayage",
       category: "hair",
-      name: "Bespoke Balayage & Gloss Toner",
-      price: 5499,
-      duration: 180,
+      name: "Balayage & Gloss Color",
+      price: 3999,
+      duration: 150,
       badge: "Signature",
-      description: "Hand-painted sun-kissed dimension tailored to your skin tone, complete with Olaplex bond protection and gloss."
+      description: "Natural sun-kissed highlights tailored to your tone."
     },
     {
       id: "hair-global-color",
       category: "hair",
-      name: "Ammonia-Free Global Hair Color",
-      price: 3499,
-      duration: 120,
+      name: "Global Hair Color",
+      price: 2499,
+      duration: 100,
       badge: "",
-      description: "Rich, luminous root-to-tip color using gentle botanical-oil formulas for mirror shine and grey coverage."
+      description: "Rich, even color from root to tip with gentle formulas."
     },
     {
       id: "hair-keratin",
       category: "hair",
-      name: "Keratin Silk Smoothing Treatment",
-      price: 4999,
-      duration: 165,
+      name: "Keratin Smoothing Treatment",
+      price: 3499,
+      duration: 140,
       badge: "Popular",
-      description: "Formaldehyde-free frizz elimination restoring mirror softness and humidity resistance for up to 4 months."
+      description: "Frizz-free, silky smooth hair for up to 4 months."
     },
     {
       id: "hair-moroccan-spa",
       category: "hair",
-      name: "Argan & Botanical Scalp Hair Spa",
-      price: 1699,
-      duration: 60,
+      name: "Hair Spa Treatment",
+      price: 1199,
+      duration: 50,
       badge: "",
-      description: "Deep nourishing argan oil infusion, ozone mist steam, acupressure head massage, and silk rinse."
+      description: "Nourishing oil infusion, steam, and scalp massage."
     },
 
     // FACIALS & SKIN
     {
       id: "skin-hydra-glow",
       category: "facials",
-      name: "Hydra-Glass Glow Facial",
-      price: 2699,
-      duration: 70,
+      name: "Hydra-Glow Facial",
+      price: 1999,
+      duration: 60,
       badge: "Popular",
-      description: "Gentle vortex exfoliation, painless pore extraction, hyaluronic serum infusion, and LED glow therapy."
+      description: "Deep cleansing, exfoliation, extraction, and hydration."
     },
     {
       id: "skin-gua-sha",
       category: "facials",
-      name: "Rose-Quartz Sculpt & Lift Ritual",
-      price: 2399,
-      duration: 75,
+      name: "Gua Sha Facial Lift",
+      price: 1799,
+      duration: 65,
       badge: "Signature",
-      description: "Botanical double cleanse, buccal & rose-quartz gua sha lymphatic drainage, peptide sheet mask, and shoulder release."
+      description: "Lymphatic drainage massage for glowing, lifted skin."
     },
     {
       id: "skin-detan",
       category: "facials",
-      name: "Vitamin-C Brightening & De-Tan",
-      price: 1199,
-      duration: 45,
+      name: "De-Tan & Brightening Facial",
+      price: 899,
+      duration: 40,
       badge: "",
-      description: "Targeted enzyme peel and antioxidant brightening pack for face and neck to revive dull, sun-tired skin."
+      description: "Revives dull, sun-tired skin with brightening formula."
     },
     {
       id: "skin-cleanup",
       category: "facials",
-      name: "Purifying Express Clean-Up",
-      price: 999,
-      duration: 40,
+      name: "Express Clean-Up",
+      price: 699,
+      duration: 35,
       badge: "",
-      description: "Steam exfoliation, gentle congestion clearing, soothing chamomile clay mask, and SPF hydration."
+      description: "Steam, extraction, mask, and SPF for clear skin."
     },
     {
       id: "skin-body-polish",
       category: "facials",
-      name: "Full Body Botanical Silk Polish",
-      price: 2999,
-      duration: 90,
+      name: "Body Polishing & Scrub",
+      price: 2299,
+      duration: 75,
       badge: "",
-      description: "Aromatic rose-almond exfoliation, brightening body pack, warm towel removal, and satin dry-oil veil."
+      description: "Full body exfoliation and moisturizing treatment."
     },
 
-    // BROWS, LASHES & WAXING
+    // BROWS, THREADING & WAXING
     {
       id: "brow-lamination",
       category: "brows",
-      name: "Feathery Brow Lamination & Tint",
-      price: 1499,
-      duration: 45,
+      name: "Brow Lamination & Tint",
+      price: 1099,
+      duration: 40,
       badge: "Popular",
-      description: "Restructures and lifts natural brow hairs into a fuller, brushed-up arch with custom tint and shaping."
+      description: "Fuller, brushed-up brows with custom tint and shape."
     },
     {
       id: "lash-lift",
       category: "brows",
-      name: "Keratin Lash Lift & Deep Tint",
-      price: 1799,
-      duration: 55,
+      name: "Lash Lift & Tint",
+      price: 1299,
+      duration: 50,
       badge: "Signature",
-      description: "Lifts, curls, and darkens your natural lashes from the root for an effortless mascara-free flutter lasting 6–8 weeks."
+      description: "Curl and darken natural lashes for 6-8 weeks."
     },
     {
       id: "brow-threading",
       category: "brows",
-      name: "Precision Brow Sculpt & Upper Lip",
-      price: 249,
-      duration: 15,
+      name: "Eyebrow Threading",
+      price: 149,
+      duration: 12,
       badge: "",
-      description: "Architectural eyebrow mapping and gentle organic cotton threading finished with cooling aloe gel."
+      description: "Precise eyebrow shaping with cooling aloe gel."
     },
     {
       id: "wax-rica-arms-legs",
       category: "brows",
-      name: "Italian Rica Wax — Full Arms & Legs",
-      price: 1399,
-      duration: 50,
+      name: "Rica Wax — Arms & Legs",
+      price: 999,
+      duration: 45,
       badge: "Popular",
-      description: "Low-temperature white chocolate or avocado Rica wax for silky, low-discomfort hair removal and soft skin."
+      description: "Gentle Rica wax for smooth, comfortable hair removal."
     },
     {
       id: "wax-full-body",
       category: "brows",
-      name: "Complete Gentle Full-Body Rica Wax",
-      price: 2499,
-      duration: 90,
+      name: "Full Body Rica Wax",
+      price: 1799,
+      duration: 75,
       badge: "",
-      description: "Head-to-toe hygienic single-use cartridge Rica waxing in a private warm suite with soothing post-wax oil."
+      description: "Head-to-toe waxing in a private warm suite."
     },
 
     // MAKEUP & BRIDAL
     {
       id: "makeup-soft-glam",
       category: "makeup",
-      name: "Party Soft-Glam HD Makeup & Hair",
-      price: 4499,
-      duration: 90,
+      name: "Party Soft-Glam Makeup",
+      price: 3499,
+      duration: 75,
       badge: "Popular",
-      description: "Skin-like luminous HD complexion, bespoke eye artistry, faux mink lashes, and styled waves or sleek bun."
+      description: "Luminous HD complexion with styled waves or sleek bun."
     },
     {
       id: "makeup-bridal",
       category: "makeup",
-      name: "Signature Bridal Airbrush Atelier",
-      price: 16500,
-      duration: 180,
+      name: "Bridal Makeup Package",
+      price: 12500,
+      duration: 150,
       badge: "Signature",
-      description: "Full luxury bridal skin prep, sweat-proof airbrush finish, custom floral/pearl updo, and complete drape styling."
+      description: "Complete bridal look with hair, draping, and touch-up kit."
     },
     {
       id: "makeup-engagement",
       category: "makeup",
-      name: "Engagement / Reception Luxe Look",
-      price: 9500,
-      duration: 135,
+      name: "Engagement / Reception Look",
+      price: 7500,
+      duration: 120,
       badge: "",
-      description: "Camera-ready editorial glamour using Chanel, Dior, Charlotte Tilbury & MAC Pro staples with hair styling."
+      description: "Camera-ready editorial glamour with hair styling."
     },
     {
       id: "makeup-draping",
       category: "makeup",
-      name: "Saree / Dupatta Draping & Floral Styling",
-      price: 1199,
-      duration: 35,
+      name: "Saree Draping & Hair Styling",
+      price: 899,
+      duration: 30,
       badge: "",
-      description: "Crisp sculpted pleating, secure invisible pinning, and fresh gajra or pearl-pin hair finishing."
+      description: "Sculpted pleating, secure pinning, and floral finishing."
     }
   ],
 
   packages: [
     {
       id: "pkg-manipedi",
-      tag: "MOST LOVED · SAVE 15%",
+      tag: "Most Popular · Save 15%",
       name: "The Mani-Pedi Reset",
-      price: 2399,
-      originalPrice: 2798,
-      duration: 130,
+      price: 1799,
+      originalPrice: 2098,
+      duration: 100,
       includes: [
-        "Signature Russian Gel Manicure",
-        "MOU Rose & Milk Luxury Pedicure",
-        "Complimentary Organic Rose Cuticle Elixir",
-        "Artisanal Hibiscus Tea & Macaron Service"
+        "Gel Manicure",
+        "Rose & Milk Luxury Pedicure",
+        "Complimentary Rose Cuticle Oil",
+        "Tea & Refreshments"
       ],
       serviceIds: ["nail-gel-mani", "pedi-rose-milk"]
     },
     {
       id: "pkg-weekend-glow",
-      tag: "ESSENTIAL RADIANCE · SAVE 18%",
+      tag: "Essential Glow · Save 18%",
       name: "The Weekend Glow Edit",
-      price: 3199,
-      originalPrice: 3747,
-      duration: 130,
+      price: 2399,
+      originalPrice: 2897,
+      duration: 110,
       includes: [
-        "Hydra-Glass Glow Facial (70 min)",
-        "Luminous Wash & Silk Blowout",
-        "Precision Brow Sculpt & Upper Lip",
-        "Complimentary Under-Eye Collagen Patches"
+        "Hydra-Glow Facial",
+        "Wash & Silk Blowout",
+        "Eyebrow Threading",
+        "Complimentary Under-Eye Patches"
       ],
       serviceIds: ["skin-hydra-glow", "hair-silk-blowout", "brow-threading"]
     },
     {
       id: "pkg-prebridal",
-      tag: "LUXURY BRIDAL SUITE · SAVE 20%",
+      tag: "Luxury Bridal · Save 20%",
       name: "The Pre-Bridal Sanctuary",
-      price: 8999,
-      originalPrice: 11294,
-      duration: 280,
+      price: 6499,
+      originalPrice: 8097,
+      duration: 240,
       includes: [
-        "Full Body Botanical Silk Polish & Rica Wax",
-        "Rose-Quartz Sculpt & Lift Facial Ritual",
-        "Gel Extensions + Gel Spa Pedicure",
-        "Argan Botanical Hair Spa & Complimentary Bridal Consult"
+        "Body Polishing & Scrub",
+        "Gua Sha Facial Lift",
+        "Gel Extensions + Gel Pedicure",
+        "Hair Spa & Bridal Consultation"
       ],
       serviceIds: ["skin-body-polish", "skin-gua-sha", "nail-extensions", "pedi-gel"]
     }
@@ -412,9 +406,9 @@ window.SALON_DATA = {
 
   stylists: [
     {
-      id: "mou",
-      name: "Moumita “Mou” Sen",
-      role: "Founder & Master Hair Director",
+      id: "moumita",
+      name: "Moumita Kundu",
+      role: "Founder & Owner",
       experience: "12+ Years",
       specialty: "Precision Cuts, Balayage & Bridal Direction",
       image: "assets/images/stylist-1.jpg",
@@ -423,9 +417,9 @@ window.SALON_DATA = {
     {
       id: "rhea",
       name: "Rhea Kapoor",
-      role: "Lead Nail Architect",
+      role: "Lead Nail Artist",
       experience: "7+ Years",
-      specialty: "Russian Manicures, BIAB & Minimalist Nail Art",
+      specialty: "Gel Manicures, Extensions & Nail Art",
       image: "assets/images/stylist-2.jpg",
       quote: "Clean cuticle artistry and whisper-thin structure make nails look effortlessly expensive."
     },
@@ -453,17 +447,17 @@ window.SALON_DATA = {
     {
       src: "assets/images/gallery-1.jpg",
       title: "Crimson Silk Gel Manicure",
-      category: "Nail Bar"
+      category: "Nail Art"
     },
     {
       src: "assets/images/service-pedicure.jpg",
       title: "Rose & Milk Brass-Bowl Pedicure",
-      category: "Foot Sanctuary"
+      category: "Foot Care"
     },
     {
       src: "assets/images/gallery-3.jpg",
       title: "Soft-Glam Bridal Prep",
-      category: "Bridal Atelier"
+      category: "Bridal"
     },
     {
       src: "assets/images/gallery-2.jpg",
@@ -478,25 +472,25 @@ window.SALON_DATA = {
     {
       src: "assets/images/service-hair.jpg",
       title: "Glossy Silk Round-Brush Blowout",
-      category: "Hair Studio"
+      category: "Hair"
     }
   ],
 
   testimonials: [
     {
-      quote: "My Russian gel manicure lasted over three weeks without a single chip, and the rose-milk pedicure literally felt like a mini vacation. Easily the cleanest, calmest women's salon in town.",
+      quote: "My gel manicure lasted over three weeks without a single chip, and the rose-milk pedicure felt like a mini vacation. Easily the cleanest, calmest salon in town.",
       author: "Priyanka Chatterjee",
       service: "Gel Manicure & Rose Pedicure",
       rating: 5
     },
     {
-      quote: "I walked in nervous about balayage and walked out obsessed. Mou listened so carefully to what suits my skin tone, and every single tool they used came straight out of a sealed sterilized pouch.",
+      quote: "I walked in nervous about balayage and walked out obsessed. Moumita listened so carefully to what suits my skin tone, and every tool came straight out of a sealed sterile pouch.",
       author: "Devika Malhotra",
       service: "Balayage & Silk Blowout",
       rating: 5
     },
     {
-      quote: "Booked the Pre-Bridal Sanctuary before my wedding—from the gua sha facial glow to the lash lift and gentle Rica waxing, the entire team made me feel pampered like family.",
+      quote: "Booked the Pre-Bridal Sanctuary before my wedding—from the gua sha facial glow to the lash lift, the entire team made me feel pampered like family.",
       author: "Shreya Bose",
       service: "Pre-Bridal Sanctuary",
       rating: 5
@@ -506,19 +500,19 @@ window.SALON_DATA = {
   faqs: [
     {
       question: "How do you maintain hygiene for manicure and pedicure instruments?",
-      answer: "Every stainless-steel cuticle nipper, pusher, and drill bit is ultrasonically cleansed and medical-grade autoclave sterilized, then sealed in an individual sterile pouch opened right in front of you. Files, buffers, and waxing cartridges are strictly single-use."
+      answer: "Every stainless-steel tool is ultrasonically cleansed and medical-grade autoclave sterilized, then sealed in an individual sterile pouch opened right in front of you. Files, buffers, and waxing cartridges are strictly single-use."
     },
     {
       question: "How long do gel manicures and nail extensions last?",
-      answer: "Our structured Russian gel manicures and BIAB overlays typically last 3 to 4 weeks without lifting or dullness. Soft-gel and acrylic extensions last 3 to 5 weeks with an optional infill around week 3."
+      answer: "Our gel manicures and BIAB overlays typically last 3 to 4 weeks without lifting or dullness. Soft-gel and acrylic extensions last 3 to 5 weeks with an optional infill around week 3."
     },
     {
-      question: "Is MOU an exclusively women-only salon?",
+      question: "Is this an exclusively women-only salon?",
       answer: "Yes. Every suite—including our hair lounge, nail & pedicure sanctuary, facial rooms, and waxing cabins—is designed as a comfortable, private space exclusively for women, staffed by trained female specialists."
     },
     {
       question: "Do I need an appointment or do you accept walk-ins?",
-      answer: "We welcome walk-ins whenever chairs are open, especially on weekday mornings. However, because our treatments are unhurried, we recommend booking online or via WhatsApp—particularly for weekends, nail extensions, and facials."
+      answer: "We welcome walk-ins whenever chairs are open, especially on weekday mornings. However, we recommend booking online or via WhatsApp—particularly for weekends, nail extensions, and facials."
     },
     {
       question: "Can I book a bridal trial or custom pre-bridal package?",

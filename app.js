@@ -51,20 +51,8 @@
   }
 
   function getSelectedServices() {
+    // For booking modal - services are selected in the modal, not in a bag
     return DATA.services.filter((s) => state.selectedServiceIds.has(s.id));
-  }
-
-  function getBagTotals() {
-    const items = getSelectedServices();
-    return items.reduce(
-      (acc, item) => {
-        acc.count += 1;
-        acc.price += item.price;
-        acc.duration += item.duration;
-        return acc;
-      },
-      { count: 0, price: 0, duration: 0 }
-    );
   }
 
   function getUpcomingDates(count) {
@@ -175,14 +163,14 @@
   }
 
   // =========================================================================
-  // 3. Render Tabbed Interactive Service Menu
+  // 3. Render Tabbed Interactive Service Menu (Pricing Section)
   // =========================================================================
   function renderMenuTabs() {
-    const tabsEl = document.getElementById("menuTabs");
+    const tabsEl = document.getElementById("priceTabs");
     if (!tabsEl) return;
 
     const tabs = [
-      { id: "all", label: "All Treatments" },
+      { id: "all", label: "All Services" },
       ...DATA.categories.map((c) => ({ id: c.id, label: c.shortName }))
     ];
 
@@ -191,7 +179,7 @@
         (tab) => `
         <button
           type="button"
-          class="menu-tab ${state.activeCategory === tab.id ? "is-active" : ""}"
+          class="price-tab ${state.activeCategory === tab.id ? "is-active" : ""}"
           role="tab"
           aria-selected="${state.activeCategory === tab.id}"
           data-menu-tab="${escapeHtml(tab.id)}"
@@ -203,7 +191,7 @@
   }
 
   function renderMenuContent() {
-    const container = document.getElementById("menuContent");
+    const container = document.getElementById("priceContent");
     if (!container) return;
 
     const q = state.searchQuery.trim().toLowerCase();
@@ -230,46 +218,35 @@
       totalMatches += items.length;
 
       html += `
-        <div class="menu-category-block">
-          <div class="menu-category-heading">
+        <div class="price-category-block">
+          <div class="price-category-heading">
             <h3>${escapeHtml(cat.name)}</h3>
-            <span>${items.length} ${items.length === 1 ? "Treatment" : "Treatments"}</span>
+            <span>${items.length} ${items.length === 1 ? "Service" : "Services"}</span>
           </div>
-          <div class="menu-grid">
+          <div class="price-list">
             ${items
               .map((svc) => {
-                const isSelected = state.selectedServiceIds.has(svc.id);
                 return `
-                  <article class="service-item">
-                    <div class="service-item__top">
-                      <div class="service-item__title-wrap">
-                        <h4 class="service-item__name">${escapeHtml(svc.name)}</h4>
-                        ${svc.badge ? `<span class="service-badge">${escapeHtml(svc.badge)}</span>` : ""}
-                      </div>
-                      <span class="service-item__dots" aria-hidden="true"></span>
-                      <span class="service-item__price">${formatPrice(svc.price)}</span>
+                  <div class="price-row">
+                    <div class="price-row__top">
+                      <span class="price-row__name">${escapeHtml(svc.name)}</span>
+                      ${svc.badge ? `<span class="price-row__badge">${escapeHtml(svc.badge)}</span>` : ""}
                     </div>
-                    <p class="service-item__desc">${escapeHtml(svc.description)}</p>
-                    <div class="service-item__footer">
-                      <span class="service-item__duration">${formatDuration(svc.duration)}</span>
-                      <div class="service-item__actions">
+                    <p class="price-row__desc">${escapeHtml(svc.description)}</p>
+                    <div class="price-row__footer">
+                      <span class="price-row__duration">${formatDuration(svc.duration)}</span>
+                      <div style="display:flex; align-items:center; gap:10px;">
+                        <span class="price-row__price">${formatPrice(svc.price)}</span>
                         <button
                           type="button"
-                          class="service-add-btn ${isSelected ? "is-selected" : ""}"
-                          data-toggle-service="${escapeHtml(svc.id)}"
-                        >
-                          ${isSelected ? "✓ Added" : "+ Add"}
-                        </button>
-                        <button
-                          type="button"
-                          class="service-book-link"
+                          class="price-row__book"
                           data-book-service="${escapeHtml(svc.id)}"
                         >
                           Book →
                         </button>
                       </div>
                     </div>
-                  </article>`;
+                  </div>`;
               })
               .join("")}
           </div>
@@ -278,31 +255,12 @@
 
     if (totalMatches === 0) {
       html = `
-        <div class="menu-empty">
-          <p>No treatments matched "<strong>${escapeHtml(state.searchQuery)}</strong>". Try searching for <em>manicure</em>, <em>pedicure</em>, <em>facial</em>, <em>hair</em>, or <em>wax</em>.</p>
+        <div class="price-empty">
+          <p>No services matched "<strong>${escapeHtml(state.searchQuery)}</strong>". Try searching for <em>manicure</em>, <em>pedicure</em>, <em>facial</em>, <em>hair</em>, or <em>wax</em>.</p>
         </div>`;
     }
 
     container.innerHTML = html;
-  }
-
-  function updateBagUI() {
-    const totals = getBagTotals();
-    const headerCount = document.getElementById("headerBagCount");
-    const floatingBag = document.getElementById("floatingBag");
-    const floatingCount = document.getElementById("floatingBagCount");
-    const floatingTotal = document.getElementById("floatingBagTotal");
-
-    if (headerCount) {
-      headerCount.textContent = String(totals.count);
-      headerCount.hidden = totals.count === 0;
-    }
-
-    if (floatingBag && floatingCount && floatingTotal) {
-      floatingCount.textContent = `${totals.count} ${totals.count === 1 ? "Treatment" : "Treatments"} Selected`;
-      floatingTotal.textContent = `${formatPrice(totals.price)} · ${formatDuration(totals.duration)}`;
-      floatingBag.classList.toggle("is-visible", totals.count > 0);
-    }
   }
 
   // =========================================================================
@@ -455,7 +413,6 @@
     state.bookingStep = options.startStep || 1;
     state.confirmedRef = "";
     renderMenuContent();
-    updateBagUI();
     renderBookingModal();
 
     bookingModal.classList.add("is-open");
@@ -470,7 +427,7 @@
   }
 
   function renderBookingModal() {
-    const totals = getBagTotals();
+    const selectedServices = getSelectedServices();
 
     // Update Step Indicator
     bookingStepIndicator.hidden = state.bookingStep === 4;
@@ -480,23 +437,12 @@
       pill.classList.toggle("is-done", n < state.bookingStep);
     });
 
-    // Update Footer Totals
-    const durEl = document.getElementById("modalTotalDuration");
-    const priceEl = document.getElementById("modalTotalPrice");
-    if (durEl && priceEl) {
-      durEl.textContent =
-        totals.count > 0
-          ? `${totals.count} ${totals.count === 1 ? "treatment" : "treatments"} · ${formatDuration(totals.duration)}`
-          : "Select at least 1 treatment";
-      priceEl.textContent = formatPrice(totals.price);
-    }
-
     if (state.bookingStep === 1) {
       bookingFooter.hidden = false;
       bookingBackBtn.hidden = true;
       bookingNextBtn.textContent = "Choose Artist & Time";
-      bookingNextBtn.disabled = totals.count === 0;
-      bookingNextBtn.style.opacity = totals.count === 0 ? "0.45" : "1";
+      bookingNextBtn.disabled = selectedServices.length === 0;
+      bookingNextBtn.style.opacity = selectedServices.length === 0 ? "0.45" : "1";
 
       const cats = [
         { id: "all", shortName: "All" },
@@ -616,8 +562,8 @@
         <div class="booking-summary-box">
           <h4>Appointment Summary</h4>
           <div class="booking-summary-list">
-            <div><strong>Treatments:</strong> ${getSelectedServices().map((s) => escapeHtml(s.name)).join(", ")}</div>
-            <div><strong>When:</strong> ${escapeHtml(selectedDateObj.label)} at ${escapeHtml(state.selectedTime)} (${formatDuration(totals.duration)})</div>
+            <div><strong>Services:</strong> ${selectedServices.map((s) => escapeHtml(s.name)).join(", ")}</div>
+            <div><strong>When:</strong> ${escapeHtml(selectedDateObj.label)} at ${escapeHtml(state.selectedTime)}</div>
             <div><strong>Specialist:</strong> ${escapeHtml(artist)}</div>
           </div>
         </div>
@@ -648,16 +594,19 @@
         state.selectedArtistId === "any"
           ? "First Available Specialist"
           : (DATA.stylists.find((s) => s.id === state.selectedArtistId)?.name || "Specialist");
-      const serviceNames = getSelectedServices().map((s) => s.name).join(", ");
+      const selectedServices = getSelectedServices();
+      const serviceNames = selectedServices.map((s) => s.name).join(", ");
+      const totalPrice = selectedServices.reduce((sum, s) => sum + s.price, 0);
+      const totalDuration = selectedServices.reduce((sum, s) => sum + s.duration, 0);
 
       const summaryText = [
         `Booking Request — ${DATA.brand.fullName}`,
         `Ref: ${state.confirmedRef}`,
         `Guest: ${state.guestName} (${state.guestPhone})`,
-        `Treatments: ${serviceNames}`,
+        `Services: ${serviceNames}`,
         `Date & Time: ${selectedDateObj.label} at ${state.selectedTime}`,
         `Specialist: ${artist}`,
-        `Estimated Total: ${formatPrice(totals.price)} (${formatDuration(totals.duration)})`,
+        `Total: ${formatPrice(totalPrice)} (${formatDuration(totalDuration)})`,
         state.guestNotes ? `Notes: ${state.guestNotes}` : ""
       ]
         .filter(Boolean)
@@ -675,10 +624,10 @@
           <div class="booking-ref-badge">Booking Ref · ${escapeHtml(state.confirmedRef)}</div>
 
           <div class="booking-confirm-receipt">
-            <div class="receipt-row"><span>Treatments</span><strong>${escapeHtml(serviceNames)}</strong></div>
+            <div class="receipt-row"><span>Services</span><strong>${escapeHtml(serviceNames)}</strong></div>
             <div class="receipt-row"><span>Date &amp; Time</span><strong>${escapeHtml(selectedDateObj.label)} · ${escapeHtml(state.selectedTime)}</strong></div>
             <div class="receipt-row"><span>Specialist</span><strong>${escapeHtml(artist)}</strong></div>
-            <div class="receipt-row"><span>Estimated Total</span><strong>${formatPrice(totals.price)} (${formatDuration(totals.duration)})</strong></div>
+            <div class="receipt-row"><span>Total</span><strong>${formatPrice(totalPrice)} (${formatDuration(totalDuration)})</strong></div>
           </div>
 
           <div class="booking-confirm-actions">
@@ -797,11 +746,11 @@
       const catId = jumpEl.dataset.jumpCategory;
       state.activeCategory = catId;
       state.searchQuery = "";
-      const searchInput = document.getElementById("menuSearchInput");
+      const searchInput = document.getElementById("priceSearchInput");
       if (searchInput) searchInput.value = "";
       renderMenuTabs();
       renderMenuContent();
-      document.getElementById("menu")?.scrollIntoView({ behavior: "smooth" });
+      document.getElementById("pricing")?.scrollIntoView({ behavior: "smooth" });
       return;
     }
 
@@ -824,7 +773,6 @@
         state.selectedServiceIds.add(id);
       }
       renderMenuContent();
-      updateBagUI();
       return;
     }
 
@@ -866,7 +814,6 @@
         state.selectedServiceIds.add(id);
       }
       renderMenuContent();
-      updateBagUI();
       renderBookingModal();
       return;
     }
@@ -917,20 +864,13 @@
   });
 
   // Search filter
-  document.getElementById("menuSearchInput")?.addEventListener("input", (e) => {
+  document.getElementById("priceSearchInput")?.addEventListener("input", (e) => {
     state.searchQuery = e.target.value;
     if (state.searchQuery.trim().length > 0 && state.activeCategory !== "all") {
       state.activeCategory = "all";
       renderMenuTabs();
     }
     renderMenuContent();
-  });
-
-  // Clear treatment bag
-  document.getElementById("clearBagBtn")?.addEventListener("click", () => {
-    state.selectedServiceIds.clear();
-    renderMenuContent();
-    updateBagUI();
   });
 
   // Gift voucher shortcut
@@ -1062,6 +1002,5 @@
   renderLookbook();
   renderTestimonials();
   renderFaqs();
-  updateBagUI();
   initReveals();
 })();

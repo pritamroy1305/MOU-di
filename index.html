@@ -2,9 +2,10 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Soundarya Ladies Beauty Parlour — Kolkata</title>
-  <meta name="description" content="Soundarya Ladies Beauty Parlour — Women-only salon in Kolkata for nails, hair, facials, threading, waxing & bridal makeup. Book your appointment online." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#E87D97" />
+  <title>Soundariya Ladies Beauty Parlour — Bolpur, Santiniketan</title>
+  <meta name="description" content="Soundariya Ladies Beauty Parlour & MK Makeup Studio by Moumita Kundu — Under Uttarayan Apartments, Bolpur–Santiniketan Rd. Bridal makeup, haircuts, 3TENX Plex, Crystal Foot Spa & skin care. Call 7908444383." />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -14,214 +15,251 @@
 </head>
 <body>
 
-  <!-- Header -->
+  <!-- Compact Mobile-First Announcement Bar -->
+  <div class="announcement-bar" id="top">
+    <div class="container announcement-bar__inner">
+      <span id="announcementText">Under Uttarayan Apartments, Bolpur · 10:30 AM – 9:00 PM (Wednesday Off)</span>
+      <a href="tel:+917908444383" class="announcement-bar__link">Call 7908444383</a>
+    </div>
+  </div>
+
+  <!-- Sticky Mobile-First Header -->
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
-      <a href="#top" class="brand-mark" aria-label="Soundarya Ladies Beauty Parlour Home">
-        <span class="brand-mark__name">Soundarya</span>
-        <span class="brand-mark__sub">Ladies Beauty Parlour</span>
+      <a href="#top" class="brand-mark" aria-label="Soundariya Ladies Beauty Parlour Home">
+        <span class="brand-mark__name" id="headerBrandName">Soundariya</span>
+        <span class="brand-mark__sub" id="headerBrandSub">Ladies Beauty Parlour</span>
       </a>
-
-      <button class="mobile-toggle" id="mobileMenuOpen" aria-label="Open menu" aria-controls="mobileDrawer" aria-expanded="false">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
-          <line x1="3" y1="7" x2="21" y2="7"></line>
-          <line x1="3" y1="12" x2="21" y2="12"></line>
-          <line x1="3" y1="17" x2="15" y2="17"></line>
-        </svg>
-      </button>
 
       <nav class="nav-group nav-group--desktop" aria-label="Primary navigation">
         <a href="#services" class="nav-link">Services</a>
-        <a href="#pricing" class="nav-link">Pricing</a>
-        <a href="#story" class="nav-link">About</a>
-        <a href="#artists" class="nav-link">Our Team</a>
-        <a href="#contact" class="nav-link">Contact</a>
+        <a href="#story" class="nav-link">Our Salon</a>
+        <a href="#packages" class="nav-link">Packages</a>
+        <a href="#artists" class="nav-link">Founder</a>
+        <a href="#gallery" class="nav-link">Instagram</a>
+        <a href="#contact" class="nav-link">Location</a>
       </nav>
 
       <div class="nav-group nav-group--right">
-        <button type="button" class="btn btn--primary btn--sm" data-open-booking>Book Now</button>
+        <a href="tel:+917908444383" class="header-phone" aria-label="Call Soundariya Ladies Beauty Parlour">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          <span>7908444383</span>
+        </a>
+        <button type="button" class="btn btn--primary btn--sm header-book-btn" data-open-enquiry="General Salon Appointment">Book Visit</button>
+        <button type="button" class="mobile-toggle" id="mobileMenuOpen" aria-label="Open menu" aria-controls="mobileDrawer" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="15" y2="17"></line>
+          </svg>
+        </button>
       </div>
     </div>
   </header>
 
-  <!-- Mobile Drawer -->
+  <!-- Mobile Navigation Drawer -->
   <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
     <div class="mobile-drawer__backdrop" id="mobileDrawerBackdrop"></div>
-    <div class="mobile-drawer__panel" role="dialog" aria-label="Mobile navigation">
+    <div class="mobile-drawer__panel" role="dialog" aria-modal="true" aria-label="Mobile navigation">
       <div class="mobile-drawer__top">
         <div class="brand-mark" style="align-items: flex-start; text-align: left;">
-          <span class="brand-mark__name" style="padding-left:0; font-size:1.55rem;">Soundarya</span>
+          <span class="brand-mark__name" style="padding-left:0; font-size:1.55rem;">Soundariya</span>
           <span class="brand-mark__sub" style="padding-left:0;">Ladies Beauty Parlour</span>
         </div>
         <button type="button" class="modal__close" id="mobileMenuClose" aria-label="Close navigation">&times;</button>
       </div>
 
       <nav class="mobile-drawer__links" aria-label="Mobile menu links">
-        <a href="#services" data-close-drawer>Services</a>
-        <a href="#pricing" data-close-drawer>Pricing</a>
-        <a href="#story" data-close-drawer>About Us</a>
-        <a href="#artists" data-close-drawer>Our Team</a>
-        <a href="#gallery" data-close-drawer>Gallery</a>
-        <a href="#contact" data-close-drawer>Contact</a>
+        <a href="#services" data-close-drawer>Our Services</a>
+        <a href="#story" data-close-drawer>Our Salon Space</a>
+        <a href="#packages" data-close-drawer>Our Packages</a>
+        <a href="#artists" data-close-drawer>Moumita Kundu</a>
+        <a href="#gallery" data-close-drawer>Instagram Feed</a>
+        <a href="#contact" data-close-drawer>Location &amp; Contact</a>
       </nav>
 
       <div class="mobile-drawer__footer">
-        <button type="button" class="btn btn--primary" data-open-booking data-close-drawer>Book Appointment</button>
-        <p class="mobile-drawer__meta">Tue–Sun · Women-Only · Kolkata</p>
+        <button type="button" class="btn btn--primary" data-open-enquiry="General Salon Appointment" data-close-drawer>Book on WhatsApp</button>
+        <a href="tel:+917908444383" class="btn btn--outline">Call 7908444383</a>
+        <p class="mobile-drawer__meta">Under Uttarayan Apartments · Bolpur – Santiniketan Rd</p>
       </div>
     </div>
   </div>
 
-  <main id="top">
+  <main>
 
-    <!-- Hero -->
+    <!-- Hero (Mobile-First) -->
     <section class="hero">
       <div class="container hero-inner">
         <div class="hero-content reveal">
-          <div class="eyebrow">Women-Only Beauty Parlour · Kolkata</div>
+          <div class="eyebrow">Women-Only Salon · Bolpur, Santiniketan</div>
           <h1 class="hero-title">Where Every Woman<br/>Feels <em>Beautiful</em></h1>
           <p class="hero-lead">
-            Nails, hair, skin, threading & bridal makeup — all in one calm,
-            women-only space. No crowds. No rush. Just you, feeling lovely.
+            Bridal makeovers, modern haircuts, 3TENX Plex therapy, Lotus Crystal Foot Spa &amp; radiant skin care — crafted personally by <strong>Moumita Kundu</strong> under <strong>Uttarayan Apartments</strong>.
           </p>
           <div class="hero-actions">
-            <button type="button" class="btn btn--primary" data-open-booking>Book an Appointment</button>
-            <a href="#services" class="btn btn--outline">See Our Services</a>
+            <button type="button" class="btn btn--primary" data-open-enquiry="Salon Appointment">Book a Visit on WhatsApp</button>
+            <a href="https://maps.app.goo.gl/8iSmBgf95qNavhPy7" target="_blank" rel="noopener" class="btn btn--outline">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              Get Directions
+            </a>
           </div>
+          <a href="#contact" class="hero-location-pill">
+            <span class="hero-location-pill__dot" aria-hidden="true"></span>
+            <span>Under Uttarayan Apartments, Bolpur – Santiniketan Rd</span>
+          </a>
           <div class="hero-trust">
             <div>
-              <div class="hero-trust__value">4.9 ★</div>
-              <div class="hero-trust__label">500+ Happy Customers</div>
+              <div class="hero-trust__value">Moumita</div>
+              <div class="hero-trust__label">Owner &amp; Stylist</div>
             </div>
             <div>
               <div class="hero-trust__value">Women-Only</div>
-              <div class="hero-trust__label">Private & Calm Space</div>
+              <div class="hero-trust__label">Calm &amp; Private</div>
             </div>
             <div>
-              <div class="hero-trust__value">Hygienic</div>
-              <div class="hero-trust__label">Sealed Sterilized Tools</div>
+              <div class="hero-trust__value">Pro Brands</div>
+              <div class="hero-trust__label">L'Oréal · O3+ · Lotus</div>
             </div>
           </div>
         </div>
         <div class="hero-visual reveal">
-          <div class="hero-arch-frame">
-            <img src="assets/images/hero-main.jpg" alt="Relaxing beauty treatment at Soundarya Parlour" loading="eager" />
+          <div class="hero-arch-frame hero-arch-frame--reception">
+            <img src="assets/images/google/moumita-reception.jpg" alt="Moumita Kundu at Soundariya Ladies Beauty Parlour reception in Bolpur" loading="eager" />
           </div>
           <div class="hero-caption-card">
-            <div class="hero-caption-card__kicker">Now Open</div>
-            <div class="hero-caption-card__title">Nails · Hair · Skin · Bridal</div>
-            <div class="hero-caption-card__meta">Complimentary tea with every visit</div>
+            <div class="hero-caption-card__kicker">Under Uttarayan Apartments</div>
+            <div class="hero-caption-card__title">Hair · Skin · Spa · Nail · Makeup</div>
+            <div class="hero-caption-card__meta">For Details: +91 79084 44383</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Services Overview -->
-    <section class="section" id="services">
+    <!-- Services Overview (No Prices) -->
+    <section class="section section--blush" id="services">
       <div class="container">
         <div class="section-header section-header--center reveal">
           <div class="eyebrow">What We Do</div>
           <h2 class="display-title">Our <em>Services</em></h2>
-          <p>Everything a woman needs — nails, hair, skin, brows, and bridal makeup.</p>
+          <p>Thoughtful beauty care for every occasion — Bengali bridal makeup, trend haircuts, Plex hair spa, crystal foot spa, facials &amp; nails.</p>
         </div>
         <div class="worlds-grid" id="worldsGrid"></div>
       </div>
     </section>
 
-    <!-- Pricing Section -->
-    <section class="section section--blush" id="pricing">
-      <div class="container">
-        <div class="section-header section-header--center reveal">
-          <div class="eyebrow">Transparent Pricing</div>
-          <h2 class="display-title">Our <em>Price List</em></h2>
-          <p>No surprises. Honest prices for every service.</p>
-        </div>
-        <div class="price-list-sheet reveal">
-          <div class="price-tabs" id="priceTabs" role="tablist" aria-label="Service categories"></div>
-          <div class="price-search">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-            </svg>
-            <input type="search" id="priceSearchInput" placeholder="Search service..." aria-label="Search services" />
-          </div>
-          <div id="priceContent" aria-live="polite"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Our Story / Owner -->
+    <!-- Our Salon & Story (Real Google Maps Salon Photos) -->
     <section class="section" id="story">
       <div class="container story-grid">
         <div class="story-media reveal">
-          <div class="story-media__main">
-            <img src="assets/images/studio-interior.jpg" alt="Soundarya Parlour interior — calm and welcoming" loading="lazy" />
+          <div class="salon-showcase">
+            <button type="button" class="salon-showcase__stage" id="salonStageBtn" aria-label="Enlarge salon photo">
+              <img id="salonStageImg" src="assets/images/google/storefront-moumita.jpg" alt="Soundariya Ladies Beauty Parlour under Uttarayan Apartments" loading="lazy" />
+              <span class="salon-showcase__overlay">
+                <span class="salon-showcase__tag" id="salonStageTag">Exterior</span>
+                <strong class="salon-showcase__title" id="salonStageTitle">Soundariya Salon — Under Uttarayan Apartments</strong>
+                <span class="salon-showcase__hint">Tap to view full photo ↗</span>
+              </span>
+            </button>
+            <div class="salon-showcase__thumbs" id="salonThumbs" role="tablist" aria-label="Real photos of Soundariya Ladies Beauty Parlour"></div>
           </div>
         </div>
         <div class="story-content reveal">
-          <div class="eyebrow">About Us</div>
-          <h2 class="display-title">Our <em>Story</em></h2>
+          <div class="eyebrow">Inside Our Newly Designed Parlour</div>
+          <h2 class="display-title">Our <em>Story</em> &amp; Space</h2>
           <p>
-            Soundarya Ladies Beauty Parlour was founded by <strong>Moumita Kundu</strong>
-            with one simple idea: every woman deserves a calm, clean, women-only space
-            where she can relax and feel beautiful.
+            <strong>Soundariya Ladies Beauty Parlour</strong> &amp; <strong>MK Makeup Studio</strong> was founded by <strong>Moumita Kundu</strong> with a heartfelt mission: to give women in Bolpur and Santiniketan a modern, peaceful, women-only sanctuary where artistry meets warmth.
           </p>
           <p>
-            With over 12 years of experience, Moumita built this parlour so women
-            wouldn't have to rush or compromise. From a quick threading appointment
-            to a full bridal package — we take the time to get it right.
-          </p>
-          <p>
-            Every tool is sterilized. Every product is tested. Every appointment
-            is unhurried. That's the Soundarya promise.
+            Nestled conveniently <strong>under Uttarayan Apartments on Bolpur – Santiniketan Road</strong>, our newly designed studio features glowing rose-gold arched styling stations, plush mauve shampoo &amp; pedicure recliners, a dedicated bridal suite, and shelves stocked exclusively with authentic brands like L'Oréal Professionnel, Schwarzkopf, Kérastase, O3+, and Lotus Professional.
           </p>
           <div class="owner-badge reveal">
             <div class="owner-badge__photo">
-              <img src="assets/images/stylist-1.jpg" alt="Moumita Kundu, Founder & Owner" loading="lazy" />
+              <img src="assets/images/moumita-avatar.jpg" alt="Moumita Kundu, Founder & Owner of Soundariya Ladies Beauty Parlour" loading="lazy" />
             </div>
             <div class="owner-badge__info">
               <div class="owner-badge__name">Moumita Kundu</div>
-              <div class="owner-badge__role">Founder &amp; Owner · 12+ Years Experience</div>
-              <div class="owner-badge__quote">"True beauty never feels rushed—every appointment should feel like a deep breath."</div>
+              <div class="owner-badge__role">Founder, Owner &amp; Master Stylist</div>
+              <div class="owner-badge__quote">"True beauty never feels rushed — every appointment should feel like a deep breath."</div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Packages -->
+    <!-- Curated Packages (No Prices) -->
     <section class="section section--blush" id="packages">
       <div class="container">
         <div class="section-header section-header--center reveal">
-          <div class="eyebrow">Save More</div>
+          <div class="eyebrow">Curated Experiences</div>
           <h2 class="display-title">Our <em>Packages</em></h2>
-          <p>Bundle services and save. Perfect for self-care days and special occasions.</p>
+          <p>Thoughtfully combined self-care, hair transformation &amp; pre-bridal rituals — message us for personalized details.</p>
         </div>
         <div class="packages-grid" id="packagesGrid"></div>
       </div>
     </section>
 
-    <!-- Our Team -->
+    <!-- Meet The Founder & Master Stylist (ONLY Moumita Kundu) -->
     <section class="section" id="artists">
       <div class="container">
         <div class="section-header section-header--center reveal">
-          <div class="eyebrow">The People Behind Your Beauty</div>
-          <h2 class="display-title">Meet Our <em>Team</em></h2>
-          <p>Experienced, trained, and passionate about making you look and feel your best.</p>
+          <div class="eyebrow">Owner &amp; Master Stylist</div>
+          <h2 class="display-title">Meet <em>Moumita Kundu</em></h2>
+          <p>The founder, owner, and creative hand behind every makeover, haircut, and bridal glow at Soundariya.</p>
         </div>
-        <div class="stylists-grid" id="stylistsGrid"></div>
+        <div class="founder-showcase reveal" id="founderShowcase"></div>
       </div>
     </section>
 
-    <!-- Gallery / Instagram Feed -->
+    <!-- Modern Instagram Latest Posts Carousel -->
     <section class="section section--blush" id="gallery">
       <div class="container">
         <div class="section-header section-header--center reveal">
-          <div class="eyebrow">Fresh From The Chair</div>
-          <h2 class="display-title">Our <em>Gallery</em></h2>
-          <p>Real results from real women. Follow us on Instagram <a href="https://instagram.com/soundarya.parlour" target="_blank" rel="noopener" style="color: var(--accent-pink); text-decoration: underline;">@soundarya.parlour</a></p>
+          <div class="eyebrow">Latest From Instagram</div>
+          <h2 class="display-title">Fresh From <em>@soundariya_2023</em></h2>
+          <p>Swipe through our latest bridal makeovers, modern haircuts, Plex gloss transformations &amp; crystal foot spas.</p>
         </div>
-        <div class="lookbook-grid" id="lookbookGrid"></div>
+
+        <!-- Instagram Profile & Filter Bar -->
+        <div class="ig-header-card reveal" id="igProfileBar"></div>
+
+        <!-- Modern Interactive Carousel -->
+        <div class="ig-carousel-shell reveal">
+          <button type="button" class="ig-nav ig-nav--prev" id="igPrevBtn" aria-label="Previous Instagram posts">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+
+          <div class="ig-carousel-viewport" id="igCarouselViewport">
+            <div class="ig-carousel-track" id="igCarouselTrack" role="region" aria-label="Latest Instagram posts carousel"></div>
+          </div>
+
+          <button type="button" class="ig-nav ig-nav--next" id="igNextBtn" aria-label="Next Instagram posts">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Carousel Controls & Progress -->
+        <div class="ig-carousel-controls reveal">
+          <div class="ig-dots" id="igDots" role="tablist" aria-label="Carousel slide indicators"></div>
+          <div class="ig-controls-meta">
+            <button type="button" class="ig-mini-arrow" id="igMiniPrev" aria-label="Previous slide">‹</button>
+            <span class="ig-counter" id="igCounter">01 / 12</span>
+            <button type="button" class="ig-mini-arrow" id="igMiniNext" aria-label="Next slide">›</button>
+            <button type="button" class="ig-autoplay-btn" id="igAutoplayBtn" aria-pressed="true" title="Toggle auto-slide">
+              <span id="igAutoplayIcon">❚❚</span>
+              <span id="igAutoplayLabel">Auto</span>
+            </button>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -231,8 +269,14 @@
         <div class="section-header section-header--center reveal">
           <div class="eyebrow">What Customers Say</div>
           <h2 class="display-title">Real <em>Reviews</em></h2>
+          <p>Trusted by brides and regulars across Bolpur &amp; Santiniketan.</p>
         </div>
         <div class="testimonials-grid" id="testimonialsGrid"></div>
+        <div class="reviews-cta reveal">
+          <a href="https://maps.app.goo.gl/8iSmBgf95qNavhPy7" target="_blank" rel="noopener" class="btn btn--outline btn--sm">
+            See Us on Google Maps &amp; Leave a Review ↗
+          </a>
+        </div>
       </div>
     </section>
 
@@ -247,58 +291,88 @@
       </div>
     </section>
 
-    <!-- Contact -->
+    <!-- Contact & Google Maps Location -->
     <section class="section" id="contact">
       <div class="container">
         <div class="section-header reveal">
-          <div class="eyebrow">Visit Us</div>
-          <h2 class="display-title">Come <em>Say Hello</em></h2>
-          <p>Book online, call us, or send a message — we'd love to hear from you.</p>
+          <div class="eyebrow">Visit Us in Bolpur – Santiniketan</div>
+          <h2 class="display-title">Find <em>Our Parlour</em></h2>
+          <p>Located right under <strong>Uttarayan Apartments</strong> on Bolpur – Santiniketan Road. Call or WhatsApp <strong>7908444383</strong> for appointments &amp; bridal bookings.</p>
         </div>
+
         <div class="contact-grid">
           <div class="visit-card reveal">
             <div class="visit-block">
-              <div class="visit-block__label">Address</div>
+              <div class="visit-block__label">Location</div>
+              <div class="visit-block__badge">Under Uttarayan Apartments</div>
               <div class="visit-block__big" id="contactAddress"></div>
               <p class="visit-block__sub" id="contactLandmark"></p>
             </div>
             <div class="visit-block">
-              <div class="visit-block__label">Hours</div>
+              <div class="visit-block__label">Opening Hours</div>
               <div class="hours-list" id="contactHours"></div>
             </div>
             <div class="visit-block">
-              <div class="visit-block__label">Get In Touch</div>
-              <div class="visit-block__big" id="contactPhone"></div>
-              <p class="visit-block__sub" id="contactEmail"></p>
+              <div class="visit-block__label">For Details &amp; Bookings</div>
+              <a href="tel:+917908444383" class="visit-block__big visit-block__phone" id="contactPhone">+91 79084 44383</a>
+              <p class="visit-block__sub" id="contactSocialNote"></p>
               <div class="visit-direct-actions">
-                <a href="#" class="btn btn--primary btn--sm" id="contactWhatsAppBtn" target="_blank" rel="noopener">WhatsApp Us</a>
-                <button type="button" class="btn btn--outline btn--sm" data-open-booking>Book Online</button>
+                <a href="https://wa.me/917908444383" class="btn btn--primary btn--sm" id="contactWhatsAppBtn" target="_blank" rel="noopener">WhatsApp Us</a>
+                <a href="https://maps.app.goo.gl/8iSmBgf95qNavhPy7" class="btn btn--outline btn--sm" id="contactDirectionsBtn" target="_blank" rel="noopener">Get Directions ↗</a>
+                <a href="tel:+917908444383" class="btn btn--outline btn--sm">Call Now</a>
               </div>
             </div>
           </div>
+
           <div class="inquiry-card reveal">
             <h3>Send Us a Message</h3>
-            <p>Questions about bridal packages, group bookings, or anything else? Write to us.</p>
+            <p>Questions about Bengali bridal dates, pre-bridal timelines, haircuts, or skin care? Message Moumita directly.</p>
             <form id="inquiryForm" novalidate>
               <div class="form-grid">
                 <div class="form-field">
                   <label for="inqFirstName">Your Name *</label>
-                  <input type="text" id="inqFirstName" name="firstName" required placeholder="Anjali" />
+                  <input type="text" id="inqFirstName" name="firstName" autocomplete="name" required placeholder="e.g. Anwesha" />
                 </div>
                 <div class="form-field">
                   <label for="inqPhone">Phone / WhatsApp *</label>
-                  <input type="tel" id="inqPhone" name="phone" required placeholder="+91 98300 00000" />
+                  <input type="tel" id="inqPhone" name="phone" autocomplete="tel" required placeholder="e.g. 98765 43210" />
                 </div>
                 <div class="form-field form-field--full">
                   <label for="inqMessage">Message *</label>
-                  <textarea id="inqMessage" name="message" required placeholder="Tell us what you need..."></textarea>
+                  <textarea id="inqMessage" name="message" required placeholder="Tell us what occasion, look, or appointment date you have in mind..."></textarea>
                 </div>
                 <div class="form-field form-field--full">
-                  <button type="submit" class="btn btn--primary">Send Message</button>
+                  <button type="submit" class="btn btn--primary">Send Inquiry on WhatsApp</button>
                 </div>
               </div>
               <div class="form-feedback" id="inquiryFeedback" hidden role="status"></div>
             </form>
+          </div>
+        </div>
+
+        <!-- Embedded Interactive Google Map -->
+        <div class="location-map-card reveal">
+          <div class="location-map-card__bar">
+            <div class="location-map-card__info">
+              <span class="location-map-card__pin" aria-hidden="true">📍</span>
+              <div>
+                <strong>Soundariya Ladies Beauty Parlour</strong>
+                <span>Under Uttarayan Apartments · Bolpur – Santiniketan Rd, Darjipara, Surashree Pally, Bolpur, WB 731204</span>
+              </div>
+            </div>
+            <a href="https://maps.app.goo.gl/8iSmBgf95qNavhPy7" target="_blank" rel="noopener" class="btn btn--primary btn--sm">
+              Open in Google Maps ↗
+            </a>
+          </div>
+          <div class="location-map-card__frame">
+            <iframe
+              id="googleMapsEmbed"
+              title="Soundariya Ladies Beauty Parlour Location Map — Under Uttarayan Apartments, Bolpur"
+              src="https://maps.google.com/maps?q=Soundariya+Ladies+Beauty+Parlour,+Bolpur+-+Santiniketan+Rd,+Bolpur,+West+Bengal+731204&amp;ll=23.6679359,87.6891388&amp;z=17&amp;output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
           </div>
         </div>
       </div>
@@ -311,26 +385,39 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="#top" class="brand-mark">
-            <span class="brand-mark__name">Soundarya</span>
+            <span class="brand-mark__name">Soundariya</span>
             <span class="brand-mark__sub">Ladies Beauty Parlour</span>
           </a>
-          <p>A calm, women-only space for nails, hair, skin, and bridal beauty in Kolkata.</p>
+          <p>
+            A calm, modern women-only beauty parlour &amp; MK Makeup Studio by Moumita Kundu — located under Uttarayan Apartments, Bolpur – Santiniketan Rd.
+          </p>
           <div class="footer-socials">
-            <a href="https://instagram.com/soundarya.parlour" aria-label="Instagram" target="_blank" rel="noopener">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <a href="https://www.instagram.com/soundariya_2023/" id="footerInstagramIcon" aria-label="Instagram @soundariya_2023" target="_blank" rel="noopener">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
                 <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
                 <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
                 <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
               </svg>
             </a>
-            <a href="#" id="footerWhatsAppIcon" aria-label="WhatsApp" target="_blank" rel="noopener">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <a href="https://www.facebook.com/profile.php?id=100078140336761&amp;mibextid=ZbWKwL" id="footerFacebookIcon" aria-label="Facebook" target="_blank" rel="noopener">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </a>
+            <a href="https://wa.me/917908444383" id="footerWhatsAppIcon" aria-label="WhatsApp" target="_blank" rel="noopener">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
               </svg>
             </a>
-            <a href="#contact" aria-label="Call Us" id="footerPhoneIcon">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <a href="tel:+917908444383" aria-label="Call 7908444383" id="footerPhoneIcon">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </a>
+            <a href="https://maps.app.goo.gl/8iSmBgf95qNavhPy7" aria-label="Google Maps Location" target="_blank" rel="noopener">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
               </svg>
             </a>
           </div>
@@ -338,79 +425,94 @@
         <div class="footer-col">
           <h4>Services</h4>
           <ul>
-            <li><a href="#services" data-jump-category="nails">Nails</a></li>
-            <li><a href="#services" data-jump-category="pedicure">Pedicure</a></li>
-            <li><a href="#services" data-jump-category="hair">Hair</a></li>
-            <li><a href="#services" data-jump-category="facials">Facials</a></li>
-            <li><a href="#services" data-jump-category="brows">Threading & Waxing</a></li>
-            <li><a href="#services" data-jump-category="makeup">Bridal Makeup</a></li>
+            <li><a href="#services">Bridal &amp; Party Makeup</a></li>
+            <li><a href="#services">Hair Cuts &amp; Plex Spa</a></li>
+            <li><a href="#services">Crystal Foot Spa</a></li>
+            <li><a href="#services">O3+ Facials &amp; Skin</a></li>
+            <li><a href="#services">Nails &amp; Nail Art</a></li>
+            <li><a href="#services">Threading &amp; Waxing</a></li>
           </ul>
         </div>
         <div class="footer-col">
           <h4>Parlour</h4>
           <ul>
-            <li><a href="#story">About Us</a></li>
-            <li><a href="#packages">Packages</a></li>
-            <li><a href="#artists">Our Team</a></li>
-            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#story">Our Salon Space</a></li>
+            <li><a href="#packages">Our Packages</a></li>
+            <li><a href="#artists">Moumita Kundu</a></li>
+            <li><a href="#gallery">Instagram Feed</a></li>
             <li><a href="#faq">FAQs</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li><a href="#contact">Location &amp; Hours</a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Book Now</h4>
-          <p style="font-size: 0.9rem; font-weight: 300; color: var(--ink-on-dark-muted);">
-            Tap to book your appointment online — quick, easy, confirmed in minutes.
+          <h4>Book a Visit</h4>
+          <p class="footer-col__text">
+            Call or WhatsApp Moumita at <strong>7908444383</strong> for bridal dates, consultations &amp; salon visits.
           </p>
-          <button type="button" class="btn btn--gold btn--sm" data-open-booking style="margin-top: 12px;">Book Appointment</button>
+          <button type="button" class="btn btn--gold btn--sm" data-open-enquiry="Salon Consultation" style="margin-top: 14px;">Book on WhatsApp</button>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>&copy; <span id="footerYear">2026</span> Soundarya Ladies Beauty Parlour. All rights reserved.</span>
-        <span>Women-Only · Kolkata</span>
+        <span>&copy; <span id="footerYear">2026</span> Soundariya Ladies Beauty Parlour. All rights reserved.</span>
+        <span>Women-Only · Under Uttarayan Apartments, Bolpur – Santiniketan</span>
       </div>
     </div>
   </footer>
 
-  <!-- Booking Modal -->
-  <div class="modal" id="bookingModal" aria-hidden="true">
+  <!-- Sticky Mobile-First Quick Action Bar -->
+  <nav class="mobile-dock" aria-label="Quick salon actions">
+    <a href="tel:+917908444383" class="mobile-dock__btn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+      </svg>
+      <span>Call</span>
+    </a>
+    <button type="button" class="mobile-dock__btn mobile-dock__btn--primary" data-open-enquiry="Salon Visit">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+      </svg>
+      <span>Book Now</span>
+    </button>
+    <a href="https://maps.app.goo.gl/8iSmBgf95qNavhPy7" target="_blank" rel="noopener" class="mobile-dock__btn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+        <circle cx="12" cy="10" r="3"></circle>
+      </svg>
+      <span>Directions</span>
+    </a>
+  </nav>
+
+  <!-- Simple 1-Step WhatsApp Visit / Consultation Sheet (NO prices, NO catalog/cart) -->
+  <div class="modal" id="consultModal" aria-hidden="true">
     <div class="modal__backdrop" data-close-modal></div>
-    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="consultModalTitle">
       <div class="modal__header">
         <div>
-          <div class="eyebrow" style="margin-bottom: 4px;">Book Your Appointment</div>
-          <h3 id="bookingModalTitle">Reserve Your Slot</h3>
+          <div class="eyebrow" style="margin-bottom: 4px;">Direct WhatsApp Consultation</div>
+          <h3 id="consultModalTitle">Plan Your Visit</h3>
         </div>
-        <button type="button" class="modal__close" data-close-modal aria-label="Close booking dialog">&times;</button>
+        <button type="button" class="modal__close" data-close-modal aria-label="Close appointment sheet">&times;</button>
       </div>
-      <div class="booking-steps" id="bookingStepIndicator">
-        <div class="booking-step-pill is-active" data-step-pill="1">1. Treatments</div>
-        <div class="booking-step-pill" data-step-pill="2">2. Time & Artist</div>
-        <div class="booking-step-pill" data-step-pill="3">3. Your Details</div>
-      </div>
-      <div class="modal__body" id="bookingModalBody"></div>
-      <div class="modal__footer" id="bookingModalFooter">
-        <div class="modal-totals">
-          <span class="modal-totals__sub" id="modalTotalDuration">Select at least 1 treatment</span>
-          <span class="modal-totals__price" id="modalTotalPrice">₹0</span>
-        </div>
-        <div class="modal-footer-btns">
-          <button type="button" class="btn btn--outline btn--sm" id="bookingBackBtn" hidden>Back</button>
-          <button type="button" class="btn btn--primary btn--sm" id="bookingNextBtn">Next Step</button>
-        </div>
-      </div>
+      <div class="modal__body" id="consultModalBody"></div>
     </div>
   </div>
 
-  <!-- Lightbox -->
-  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Gallery photo preview">
+  <!-- Rich Lightbox (Instagram Posts & Google Salon Photos) -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Photo preview">
     <button type="button" class="lightbox__close" id="lightboxClose" aria-label="Close preview">&times;</button>
     <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Previous photo">&#8249;</button>
     <figure class="lightbox__figure">
-      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox__media">
+        <img id="lightboxImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" />
+      </div>
       <figcaption class="lightbox__caption">
-        <span id="lightboxCat"></span>
-        <strong id="lightboxTitle"></strong>
+        <div class="lightbox__meta-row">
+          <span class="lightbox__cat" id="lightboxCat"></span>
+          <span class="lightbox__date" id="lightboxDate"></span>
+        </div>
+        <strong class="lightbox__title" id="lightboxTitle"></strong>
+        <p class="lightbox__desc" id="lightboxDesc"></p>
+        <div class="lightbox__actions" id="lightboxActions"></div>
       </figcaption>
     </figure>
     <button type="button" class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Next photo">&#8250;</button>

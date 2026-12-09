@@ -1,526 +1,440 @@
 /**
- * Soundarya Ladies Beauty Parlour
+ * Soundariya Ladies Beauty Parlour — Bolpur, Santiniketan
  * Centralized editable content configuration.
- * Edit brand info, services, packages, stylists, testimonials, and FAQs here.
+ * Real Google Maps location & photos, Moumita Kundu owner profile,
+ * services & packages (no prices displayed), and latest Instagram posts (@soundariya_2023).
  */
 window.SALON_DATA = {
   brand: {
-    name: "Soundarya",
+    name: "Soundariya",
     subtitle: "Ladies Beauty Parlour",
-    fullName: "Soundarya Ladies Beauty Parlour",
+    fullName: "Soundariya Ladies Beauty Parlour",
+    studioName: "MK Makeup Studio",
     tagline: "Where Every Woman Feels Beautiful",
-    currency: "₹",
-    phoneDisplay: "+91 98300 00000",
-    phoneHref: "+919830000000",
-    whatsappNumber: "919830000000",
-    email: "hello@soundaryaparlour.in",
-    instagramHandle: "@soundarya.parlour",
-    addressLine1: "42 Park Street, 2nd Floor",
-    addressLine2: "Kolkata — 700016",
-    landmark: "Near Park Street Metro · Private Women's Entrance",
-    announcement:
-      "Open Tuesday – Sunday · 10:00 AM – 8:00 PM  ·  Complimentary Tea  ·  15% Off Your First Visit",
+    city: "Bolpur, Santiniketan",
+    phoneDisplay: "+91 79084 44383",
+    phoneRaw: "7908444383",
+    phoneHref: "+917908444383",
+    whatsappNumber: "917908444383",
+    instagramHandle: "@soundariya_2023",
+    instagramUrl: "https://www.instagram.com/soundariya_2023/",
+    muaHandle: "@moumita3804",
+    muaUrl: "https://www.instagram.com/moumita3804/",
+    facebookUrl: "https://www.facebook.com/profile.php?id=100078140336761&mibextid=ZbWKwL",
+    googleMapsUrl: "https://maps.app.goo.gl/8iSmBgf95qNavhPy7",
+    googleMapsEmbedUrl:
+      "https://maps.google.com/maps?q=Soundariya+Ladies+Beauty+Parlour,+Bolpur+-+Santiniketan+Rd,+Bolpur,+West+Bengal+731204&ll=23.6679359,87.6891388&z=17&output=embed",
+    coordinates: { lat: 23.6679359, lng: 87.6891388 },
+    plusCode: "MM9Q+5M Bolpur, West Bengal",
+    addressBuilding: "Under Uttarayan Apartments",
+    addressLine1: "Under Uttarayan Apartments, Bolpur – Santiniketan Rd",
+    addressLine2: "Darjipara, Surashree Pally, Bolpur, West Bengal 731204",
+    landmark: "Under Uttarayan Apartments · Santiniketan Road · Plus Code: MM9Q+5M",
+    announcement: "Under Uttarayan Apartments, Bolpur · 10:30 AM – 9:00 PM (Wednesday Off)",
+    closedDayIndex: 3, // Wednesday
+    closedDayName: "Wednesday",
     hours: [
-      { days: "Tuesday – Friday", time: "10:00 AM – 8:00 PM" },
-      { days: "Saturday – Sunday", time: "9:30 AM – 8:30 PM" },
-      { days: "Monday", time: "Closed" }
+      { days: "Mon – Tue & Thu – Sun", time: "10:30 AM – 9:00 PM" },
+      { days: "Wednesday", time: "Weekly Off (Closed)" }
     ]
   },
 
+  // Services showcase (informational & consultation-first — zero prices)
   categories: [
     {
-      id: "nails",
-      name: "Nails & Nail Art",
-      shortName: "Nails",
-      image: "assets/images/service-nails.jpg",
-      blurb: "Classic manicures, gel polish, extensions, and beautiful nail art."
-    },
-    {
-      id: "pedicure",
-      name: "Pedicure & Foot Care",
-      shortName: "Pedicure",
-      image: "assets/images/service-pedicure.jpg",
-      blurb: "Relaxing foot soaks, scrub, callus care, and polish finish."
+      id: "makeup",
+      eyebrow: "MK Makeup Studio",
+      name: "Bridal & Party Makeup",
+      shortName: "Bridal & Makeup",
+      image: "assets/images/instagram/post-05-ivory-bridal.jpg",
+      blurb: "Traditional Bengali bridal, HD soft-glam, engagement, Briddhi & reception looks tailored to your features.",
+      highlights: ["Bengali Bridal", "Engagement & Briddhi", "Party Soft-Glam", "Saree Draping"]
     },
     {
       id: "hair",
-      name: "Hair Cut, Color & Spa",
+      eyebrow: "Hair Studio",
+      name: "Hair Cut, Color & Plex Spa",
       shortName: "Hair",
-      image: "assets/images/service-hair.jpg",
-      blurb: "Cuts, blowouts, color, keratin treatment, and hair spa rituals."
+      image: "assets/images/instagram/post-07-plex-treatment.jpg",
+      blurb: "Modern Wolf, Butterfly & layered cuts, L'Oréal & Schwarzkopf color, Keratin & 3TENX Plex repair.",
+      highlights: ["Wolf & Butterfly Cut", "3TENX Plex Repair", "Keratin Smoothing", "Global Color & Spa"]
+    },
+    {
+      id: "pedicure",
+      eyebrow: "Foot Sanctuary",
+      name: "Pedicure & Crystal Foot Spa",
+      shortName: "Foot Spa",
+      image: "assets/images/google/salon-spa-recliner.jpg",
+      blurb: "Our signature Lotus Professional Crystal Foot Spa, relaxing warm soaks & plush recliner care.",
+      highlights: ["Lotus Crystal Foot Spa", "Classic Spa Pedicure", "Paraffin Hydration", "Gel Polish"]
     },
     {
       id: "facials",
+      eyebrow: "Skin & Glow",
       name: "Facials & Skin Care",
-      shortName: "Skin",
+      shortName: "Skin & Facials",
       image: "assets/images/service-facial.jpg",
-      blurb: "Glow facials, de-tan treatments, and skin care for every budget."
+      blurb: "O3+ & Lotus brightening facials, soothing de-tan rituals, express clean-ups & pre-bridal body polishing.",
+      highlights: ["O3+ Bridal Facial", "Hydra-Glow Therapy", "De-Tan Ritual", "Body Polishing"]
+    },
+    {
+      id: "nails",
+      eyebrow: "Nail Bar",
+      name: "Nails & Nail Art",
+      shortName: "Nails",
+      image: "assets/images/service-nails.jpg",
+      blurb: "Classic manicures, mirror-shine gel polish, custom nail extensions & subtle bridal nail art.",
+      highlights: ["Gel Manicure", "Nail Extensions", "Bridal Nail Art", "Gentle Removal"]
     },
     {
       id: "brows",
+      eyebrow: "Essentials",
       name: "Brows, Threading & Waxing",
       shortName: "Brows & Waxing",
       image: "assets/images/service-brows-makeup.jpg",
-      blurb: "Eyebrow shaping, threading, and gentle waxing services."
-    },
-    {
-      id: "makeup",
-      name: "Bridal & Party Makeup",
-      shortName: "Makeup",
-      image: "assets/images/gallery-3.jpg",
-      blurb: "Bridal makeup, party looks, and saree draping done right."
+      blurb: "Precision eyebrow shaping, brow lamination & gentle Italian Rica waxing in a private cabin.",
+      highlights: ["Eyebrow Threading", "Brow Lamination", "Rica Waxing", "Full Body Wax"]
     }
   ],
 
-  services: [
-    // NAILS
-    {
-      id: "nail-classic-mani",
-      category: "nails",
-      name: "Classic Manicure",
-      price: 499,
-      duration: 35,
-      badge: "",
-      description: "Nail shaping, cuticle care, hand massage, and polish."
-    },
-    {
-      id: "nail-gel-mani",
-      category: "nails",
-      name: "Gel Manicure",
-      price: 899,
-      duration: 50,
-      badge: "Popular",
-      description: "Long-lasting gel polish with mirror shine, lasts 3+ weeks."
-    },
-    {
-      id: "nail-biab",
-      category: "nails",
-      name: "BIAB Builder Gel Overlay",
-      price: 1299,
-      duration: 70,
-      badge: "Signature",
-      description: "Strengthens natural nails, perfect for nail growth."
-    },
-    {
-      id: "nail-extensions",
-      category: "nails",
-      name: "Gel/Acrylic Extensions",
-      price: 1799,
-      duration: 90,
-      badge: "",
-      description: "Custom length and shape in almond, coffin, or square."
-    },
-    {
-      id: "nail-art-chrome",
-      category: "nails",
-      name: "Nail Art & Chrome Finish",
-      price: 399,
-      duration: 20,
-      badge: "",
-      description: "Chrome, micro-French, gold leaf, or minimalist designs."
-    },
-    {
-      id: "nail-removal",
-      category: "nails",
-      name: "Gentle Gel Removal",
-      price: 299,
-      duration: 25,
-      badge: "",
-      description: "Safe removal with nail strengthening treatment."
-    },
-
-    // PEDICURE
-    {
-      id: "pedi-classic",
-      category: "pedicure",
-      name: "Classic Spa Pedicure",
-      price: 699,
-      duration: 40,
-      badge: "",
-      description: "Warm soak, scrub, cuticle care, and polish."
-    },
-    {
-      id: "pedi-rose-milk",
-      category: "pedicure",
-      name: "Rose & Milk Luxury Pedicure",
-      price: 1299,
-      duration: 60,
-      badge: "Signature",
-      description: "Rose petal soak, exfoliation, mask, and foot massage."
-    },
-    {
-      id: "pedi-gel",
-      category: "pedicure",
-      name: "Gel Polish Pedicure",
-      price: 1399,
-      duration: 65,
-      badge: "Popular",
-      description: "Spa pedicure with LED gel polish that lasts 4-5 weeks."
-    },
-    {
-      id: "pedi-paraffin",
-      category: "pedicure",
-      name: "Paraffin Wax Treatment",
-      price: 1499,
-      duration: 70,
-      badge: "",
-      description: "Deep hydration for dry heels and cracked skin."
-    },
-
-    // HAIR
-    {
-      id: "hair-cut-blowout",
-      category: "hair",
-      name: "Women's Cut & Blowout",
-      price: 999,
-      duration: 50,
-      badge: "Popular",
-      description: "Consultation, precision cut, and bouncy blow-dry style."
-    },
-    {
-      id: "hair-silk-blowout",
-      category: "hair",
-      name: "Wash & Silk Blowout",
-      price: 599,
-      duration: 40,
-      badge: "",
-      description: "Cleansing, moisture mask, and smooth blowout style."
-    },
-    {
-      id: "hair-balayage",
-      category: "hair",
-      name: "Balayage & Gloss Color",
-      price: 3999,
-      duration: 150,
-      badge: "Signature",
-      description: "Natural sun-kissed highlights tailored to your tone."
-    },
-    {
-      id: "hair-global-color",
-      category: "hair",
-      name: "Global Hair Color",
-      price: 2499,
-      duration: 100,
-      badge: "",
-      description: "Rich, even color from root to tip with gentle formulas."
-    },
-    {
-      id: "hair-keratin",
-      category: "hair",
-      name: "Keratin Smoothing Treatment",
-      price: 3499,
-      duration: 140,
-      badge: "Popular",
-      description: "Frizz-free, silky smooth hair for up to 4 months."
-    },
-    {
-      id: "hair-moroccan-spa",
-      category: "hair",
-      name: "Hair Spa Treatment",
-      price: 1199,
-      duration: 50,
-      badge: "",
-      description: "Nourishing oil infusion, steam, and scalp massage."
-    },
-
-    // FACIALS & SKIN
-    {
-      id: "skin-hydra-glow",
-      category: "facials",
-      name: "Hydra-Glow Facial",
-      price: 1999,
-      duration: 60,
-      badge: "Popular",
-      description: "Deep cleansing, exfoliation, extraction, and hydration."
-    },
-    {
-      id: "skin-gua-sha",
-      category: "facials",
-      name: "Gua Sha Facial Lift",
-      price: 1799,
-      duration: 65,
-      badge: "Signature",
-      description: "Lymphatic drainage massage for glowing, lifted skin."
-    },
-    {
-      id: "skin-detan",
-      category: "facials",
-      name: "De-Tan & Brightening Facial",
-      price: 899,
-      duration: 40,
-      badge: "",
-      description: "Revives dull, sun-tired skin with brightening formula."
-    },
-    {
-      id: "skin-cleanup",
-      category: "facials",
-      name: "Express Clean-Up",
-      price: 699,
-      duration: 35,
-      badge: "",
-      description: "Steam, extraction, mask, and SPF for clear skin."
-    },
-    {
-      id: "skin-body-polish",
-      category: "facials",
-      name: "Body Polishing & Scrub",
-      price: 2299,
-      duration: 75,
-      badge: "",
-      description: "Full body exfoliation and moisturizing treatment."
-    },
-
-    // BROWS, THREADING & WAXING
-    {
-      id: "brow-lamination",
-      category: "brows",
-      name: "Brow Lamination & Tint",
-      price: 1099,
-      duration: 40,
-      badge: "Popular",
-      description: "Fuller, brushed-up brows with custom tint and shape."
-    },
-    {
-      id: "lash-lift",
-      category: "brows",
-      name: "Lash Lift & Tint",
-      price: 1299,
-      duration: 50,
-      badge: "Signature",
-      description: "Curl and darken natural lashes for 6-8 weeks."
-    },
-    {
-      id: "brow-threading",
-      category: "brows",
-      name: "Eyebrow Threading",
-      price: 149,
-      duration: 12,
-      badge: "",
-      description: "Precise eyebrow shaping with cooling aloe gel."
-    },
-    {
-      id: "wax-rica-arms-legs",
-      category: "brows",
-      name: "Rica Wax — Arms & Legs",
-      price: 999,
-      duration: 45,
-      badge: "Popular",
-      description: "Gentle Rica wax for smooth, comfortable hair removal."
-    },
-    {
-      id: "wax-full-body",
-      category: "brows",
-      name: "Full Body Rica Wax",
-      price: 1799,
-      duration: 75,
-      badge: "",
-      description: "Head-to-toe waxing in a private warm suite."
-    },
-
-    // MAKEUP & BRIDAL
-    {
-      id: "makeup-soft-glam",
-      category: "makeup",
-      name: "Party Soft-Glam Makeup",
-      price: 3499,
-      duration: 75,
-      badge: "Popular",
-      description: "Luminous HD complexion with styled waves or sleek bun."
-    },
-    {
-      id: "makeup-bridal",
-      category: "makeup",
-      name: "Bridal Makeup Package",
-      price: 12500,
-      duration: 150,
-      badge: "Signature",
-      description: "Complete bridal look with hair, draping, and touch-up kit."
-    },
-    {
-      id: "makeup-engagement",
-      category: "makeup",
-      name: "Engagement / Reception Look",
-      price: 7500,
-      duration: 120,
-      badge: "",
-      description: "Camera-ready editorial glamour with hair styling."
-    },
-    {
-      id: "makeup-draping",
-      category: "makeup",
-      name: "Saree Draping & Hair Styling",
-      price: 899,
-      duration: 30,
-      badge: "",
-      description: "Sculpted pleating, secure pinning, and floral finishing."
-    }
-  ],
-
+  // Curated Packages — ZERO prices or discount claims
   packages: [
     {
-      id: "pkg-manipedi",
-      tag: "Most Popular · Save 15%",
-      name: "The Mani-Pedi Reset",
-      price: 1799,
-      originalPrice: 2098,
-      duration: 100,
+      id: "pkg-crystal-reset",
+      tag: "Most Popular",
+      name: "The Crystal Spa & Glow Reset",
+      subtitle: "Ideal for weekend self-care & instant radiance",
       includes: [
-        "Gel Manicure",
-        "Rose & Milk Luxury Pedicure",
-        "Complimentary Rose Cuticle Oil",
-        "Tea & Refreshments"
-      ],
-      serviceIds: ["nail-gel-mani", "pedi-rose-milk"]
+        "Lotus Professional Crystal Foot Spa",
+        "De-Tan & Brightening Facial",
+        "Precision Eyebrow Threading",
+        "Complimentary Refreshments"
+      ]
     },
     {
-      id: "pkg-weekend-glow",
-      tag: "Essential Glow · Save 18%",
-      name: "The Weekend Glow Edit",
-      price: 2399,
-      originalPrice: 2897,
-      duration: 110,
+      id: "pkg-hair-makeover",
+      tag: "Signature Hair",
+      name: "The Hair Transformation Edit",
+      subtitle: "Fresh face-framing shape with silky glass-shine repair",
       includes: [
-        "Hydra-Glow Facial",
-        "Wash & Silk Blowout",
-        "Eyebrow Threading",
-        "Complimentary Under-Eye Patches"
-      ],
-      serviceIds: ["skin-hydra-glow", "hair-silk-blowout", "brow-threading"]
+        "Wolf / Butterfly / Layered Haircut",
+        "3TENX Plex Bond-Repair Treatment",
+        "Silk Round-Brush Blowout",
+        "Relaxing Scalp Massage & Serum Finish"
+      ]
     },
     {
       id: "pkg-prebridal",
-      tag: "Luxury Bridal · Save 20%",
-      name: "The Pre-Bridal Sanctuary",
-      price: 6499,
-      originalPrice: 8097,
-      duration: 240,
+      tag: "Bridal Sanctuary",
+      name: "The Pre-Bridal Glow Package",
+      subtitle: "Complete wedding-ready skin, hair & nail prep",
       includes: [
-        "Body Polishing & Scrub",
-        "Gua Sha Facial Lift",
-        "Gel Extensions + Gel Pedicure",
-        "Hair Spa & Bridal Consultation"
-      ],
-      serviceIds: ["skin-body-polish", "skin-gua-sha", "nail-extensions", "pedi-gel"]
+        "O3+ Bridal Brightening Facial",
+        "Pre-Bridal Full Body Polishing",
+        "Lotus Crystal Foot Spa & Gel Nails",
+        "1-on-1 Bridal Consultation with Moumita"
+      ]
     }
   ],
 
+  // Only Moumita Kundu — Main Owner, Founder & Lead Stylist
   stylists: [
     {
       id: "moumita",
       name: "Moumita Kundu",
-      role: "Founder & Owner",
-      experience: "12+ Years",
-      specialty: "Precision Cuts, Balayage & Bridal Direction",
-      image: "assets/images/stylist-1.jpg",
-      quote: "True beauty never feels rushed—every appointment should feel like a deep breath."
-    },
-    {
-      id: "rhea",
-      name: "Rhea Kapoor",
-      role: "Lead Nail Artist",
-      experience: "7+ Years",
-      specialty: "Gel Manicures, Extensions & Nail Art",
-      image: "assets/images/stylist-2.jpg",
-      quote: "Clean cuticle artistry and whisper-thin structure make nails look effortlessly expensive."
-    },
-    {
-      id: "ananya",
-      name: "Ananya Das",
-      role: "Senior Esthetician & Spa Lead",
-      experience: "9+ Years",
-      specialty: "Hydra Facials, Gua Sha & Luxury Pedicures",
-      image: "assets/images/stylist-3.jpg",
-      quote: "Healthy, calm skin and soft, cared-for feet are the quiet luxuries you carry every day."
-    },
-    {
-      id: "meera",
-      name: "Meera Nair",
-      role: "Bridal Makeup & Brow Artist",
-      experience: "8+ Years",
-      specialty: "Airbrush Soft-Glam, Brow Lamination & Lash Lifts",
-      image: "assets/images/stylist-4.jpg",
-      quote: "Makeup should reveal your radiance, never mask the woman underneath."
+      role: "Founder, Owner & Master Stylist",
+      studio: "Soundariya Ladies Beauty Parlour & MK Makeup Studio",
+      experience: "12+ Years Experience",
+      specialty: "Bengali & HD Bridal Makeup · Precision Haircuts · Skin & Hair Transformations",
+      image: "assets/images/moumita-founder.jpg",
+      avatarImage: "assets/images/moumita-avatar.jpg",
+      receptionImage: "assets/images/google/moumita-reception.jpg",
+      quote:
+        "True beauty never feels rushed — every woman who walks into Soundariya deserves personal attention, genuine care, and a look made just for her.",
+      bio:
+        "As the founder, owner, and main stylist of Soundariya Ladies Beauty Parlour & MK Makeup Studio in Bolpur–Santiniketan, Moumita Kundu personally crafts and oversees every bridal makeover, advance haircut, hair repair ritual, and skincare session. Combining years of certified artistry with authentic brands like L'Oréal Professionnel, Schwarzkopf, O3+, and Lotus Professional, she has created a calm, modern, women-only sanctuary under Uttarayan Apartments.",
+      highlights: [
+        "Bengali & HD Bridal Makeup",
+        "Wolf, Butterfly & Layered Cuts",
+        "3TENX Plex & Keratin Therapy",
+        "O3+ & Lotus Pro Skin Care",
+        "Personal 1-on-1 Styling"
+      ]
     }
   ],
 
-  lookbook: [
+  // Real photos taken directly from Soundariya Ladies Beauty Parlour's Google Maps page
+  salonSpaces: [
     {
-      src: "assets/images/gallery-1.jpg",
-      title: "Crimson Silk Gel Manicure",
-      category: "Nail Art"
+      src: "assets/images/google/storefront-moumita.jpg",
+      title: "Soundariya Salon — Under Uttarayan Apartments",
+      category: "Exterior",
+      caption: "Our freshly redesigned salon entrance on Bolpur – Santiniketan Rd with owner Moumita Kundu."
     },
     {
-      src: "assets/images/service-pedicure.jpg",
-      title: "Rose & Milk Brass-Bowl Pedicure",
-      category: "Foot Care"
+      src: "assets/images/google/moumita-reception.jpg",
+      title: "Reception & Branded Product Lounge",
+      category: "Reception",
+      caption: "Moumita Kundu at our glowing arched reception stocked with O3+, Cetaphil, Kérastase & Schwarzkopf."
     },
     {
-      src: "assets/images/gallery-3.jpg",
-      title: "Soft-Glam Bridal Prep",
-      category: "Bridal"
+      src: "assets/images/google/salon-styling-floor.jpg",
+      title: "Arched Rose-Gold Styling Floor",
+      category: "Hair & Styling",
+      caption: "Three backlit arched styling mirrors, marble walls, and plush mauve styling chairs."
     },
     {
-      src: "assets/images/gallery-2.jpg",
-      title: "Botanical Elixir Spa Rituals",
-      category: "Skin & Spa"
+      src: "assets/images/google/salon-shampoo-lounge.jpg",
+      title: "Relaxing Hair-Wash & Shampoo Zone",
+      category: "Hair Spa",
+      caption: "Dedicated reclining ceramic wash stations bathed in calm ambient lighting."
     },
     {
-      src: "assets/images/gallery-4.jpg",
-      title: "Milky Blush Minimalist Nail Art",
-      category: "Nail Art"
+      src: "assets/images/google/salon-spa-recliner.jpg",
+      title: "Luxury Pedicure & Crystal Foot Spa Chair",
+      category: "Foot Spa",
+      caption: "Plush quilted mauve recliner lounge designed for Lotus Crystal Foot Spa & pedicures."
     },
     {
-      src: "assets/images/service-hair.jpg",
-      title: "Glossy Silk Round-Brush Blowout",
-      category: "Hair"
+      src: "assets/images/google/mk-makeup-studio.jpg",
+      title: "MK Makeup Studio — Bridal Suite",
+      category: "Bridal Studio",
+      caption: "Moumita Kundu's dedicated bridal & makeover studio space inside Soundariya Salon."
+    },
+    {
+      src: "assets/images/google/salon-products-shelf.jpg",
+      title: "Certified Salon-Grade Products",
+      category: "Pro Brands",
+      caption: "100% genuine L'Oréal Majirel, Schwarzkopf, Streax Pro, and nourishing haircare formulas."
+    }
+  ],
+
+  // Real Instagram profile & latest 12 posts fetched from https://www.instagram.com/soundariya_2023/
+  instagramProfile: {
+    handle: "@soundariya_2023",
+    name: "SOUNDARIYA’S MAKEOVER",
+    category: "MUA | Beauty Salon",
+    location: "Santiniketan, Bolpur",
+    postsCount: 109,
+    followersCount: 122,
+    avatar: "assets/images/instagram/profile.jpg",
+    url: "https://www.instagram.com/soundariya_2023/",
+    collabHandle: "@moumita3804"
+  },
+
+  instagramPosts: [
+    {
+      id: "ig-01",
+      title: "Lotus Professional Crystal Foot Spa",
+      category: "spa",
+      categoryLabel: "Foot Spa",
+      mediaType: "reel",
+      date: "May 20, 2025",
+      image: "assets/images/instagram/post-01-foot-spa.jpg",
+      permalink: "https://www.instagram.com/moumita3804/reel/DJ390smy1m3/",
+      caption:
+        "Get a relaxing Foot Spa from Lotus Professional Crystal Spa at Soundariya Ladies Beauty Parlour, Santiniketan Road, Bolpur. Call 7908444383 to book.",
+      tags: ["#footspa", "#pedicure", "#lotusprofessional"]
+    },
+    {
+      id: "ig-02",
+      title: "Fresh Textured Wolf Haircut",
+      category: "hair",
+      categoryLabel: "Haircut",
+      mediaType: "reel",
+      date: "May 2025",
+      image: "assets/images/instagram/post-02-wolf-haircut.jpg",
+      permalink: "https://www.instagram.com/moumita3804/reel/DJb0T4xSR2T/",
+      caption:
+        "Modern face-framing Wolf Haircut crafted at Soundariya Ladies Beauty Parlour, Santiniketan Road, Bolpur. Soft movement and effortless volume.",
+      tags: ["#wolfhaircut", "#layershaircut", "#santiniketan"]
+    },
+    {
+      id: "ig-03",
+      title: "Teal Banarasi Party Glam Makeup",
+      category: "bridal",
+      categoryLabel: "Party Makeup",
+      mediaType: "carousel",
+      date: "May 8, 2025",
+      image: "assets/images/instagram/post-03-party-makeup.jpg",
+      permalink: "https://www.instagram.com/moumita3804/p/DJZS4r-y2JZ/",
+      caption:
+        "Party Makeup look paired with a teal Banarasi silk saree, soft curls, and luminous rose-berry lip by Moumita Kundu at Soundariya Ladies Beauty Parlour.",
+      tags: ["#partymakeup", "#makeuplooks", "#bolpur"]
+    },
+    {
+      id: "ig-04",
+      title: "Bouncy Butterfly & Layer Haircut",
+      category: "hair",
+      categoryLabel: "Haircut",
+      mediaType: "reel",
+      date: "May 2025",
+      image: "assets/images/instagram/post-04-butterfly-haircut.jpg",
+      permalink: "https://www.instagram.com/moumita3804/reel/DJYeoEFyfxc/",
+      caption:
+        "Feathered Butterfly & Layered Haircut with bouncy blow-dry finish at Soundariya Ladies Beauty Parlour, Bolpur – Santiniketan.",
+      tags: ["#butterflyhaircut", "#layerhaircut", "#bolpur"]
+    },
+    {
+      id: "ig-05",
+      title: "Ivory Bridal Editorial Makeover",
+      category: "bridal",
+      categoryLabel: "Bridal Makeup",
+      mediaType: "photo",
+      date: "Apr 30, 2025",
+      image: "assets/images/instagram/post-05-ivory-bridal.jpg",
+      permalink: "https://www.instagram.com/moumita3804/p/DJETGdkyDpC/",
+      caption:
+        "Bridal Booking Open! Dreamy ivory-and-gold bridal makeover with luminous HD skin, warm rose-gold eyes, and classic red roses by Moumita Kundu.",
+      tags: ["#bridalmakeup", "#santiniketanmakeupartist", "#bookingopen"]
+    },
+    {
+      id: "ig-06",
+      title: "Soft Flowing Long Layers Cut",
+      category: "hair",
+      categoryLabel: "Haircut",
+      mediaType: "reel",
+      date: "Apr 29, 2025",
+      image: "assets/images/instagram/post-06-long-layers.jpg",
+      permalink: "https://www.instagram.com/moumita3804/reel/DJBSK8sS2CI/",
+      caption:
+        "Long Layers haircut styled with natural bounce while preserving length and shine — done at Soundariya Ladies Beauty Parlour.",
+      tags: ["#longlayers", "#haircut", "#bolpursantiniketan"]
+    },
+    {
+      id: "ig-07",
+      title: "3TENX Plex Gloss Hair Treatment",
+      category: "hair",
+      categoryLabel: "Hair Spa",
+      mediaType: "reel",
+      date: "Apr 27, 2025",
+      image: "assets/images/instagram/post-07-plex-treatment.jpg",
+      permalink: "https://www.instagram.com/moumita3804/reel/DI8z1rWyjFz/",
+      caption:
+        "Silky, frizz-free, glass-shine hair transformation after our 3TENX Plex Repair Treatment at Soundariya Ladies Beauty Parlour.",
+      tags: ["#plextreatment", "#3tenx", "#haircare"]
+    },
+    {
+      id: "ig-08",
+      title: "Traditional Bengali Bride Makeover",
+      category: "bridal",
+      categoryLabel: "Bengali Bride",
+      mediaType: "carousel",
+      date: "Mar 4, 2025",
+      image: "assets/images/instagram/post-08-bengali-bride.jpg",
+      permalink: "https://www.instagram.com/soundariya_2023/p/DGxsZpmy84O/",
+      caption:
+        "Timeless Bengali Bride in crimson Banarasi, delicate hand-painted chandan kalka art, shola mukut, and radiant long-wear bridal makeup.",
+      tags: ["#bengalibride", "#bride", "#bolpurshantiniketan"]
+    },
+    {
+      id: "ig-09",
+      title: "Bengali Bridal Draping & Veil Setting",
+      category: "bridal",
+      categoryLabel: "Bengali Bride",
+      mediaType: "reel",
+      date: "Mar 3, 2025",
+      image: "assets/images/instagram/post-09-bride-booking.jpg",
+      permalink: "https://www.instagram.com/moumita3804/reel/DGvss3tSfpt/",
+      caption:
+        "Bengali Bride Booking Open! Contact 7908444383 for complete bridal makeup, traditional kalka artwork, jewellery setting & veil draping.",
+      tags: ["#bengalibride", "#bridalbooking", "#bolpurmakeupartist"]
+    },
+    {
+      id: "ig-10",
+      title: "Royal Blue Saree Engagement Glam",
+      category: "bridal",
+      categoryLabel: "Engagement",
+      mediaType: "carousel",
+      date: "Feb 8, 2025",
+      image: "assets/images/instagram/post-10-engagement-makeup.jpg",
+      permalink: "https://www.instagram.com/moumita3804/p/DFzSWyVyuuS/",
+      caption:
+        "Graceful Engagement Makeup with fresh jasmine florals, soft matte berry lip, and clean glowing base at Soundariya Ladies Beauty Parlour.",
+      tags: ["#engagementmakeup", "#bengalibrides", "#soundariya"]
+    },
+    {
+      id: "ig-11",
+      title: "Traditional Briddhi Ceremony Look",
+      category: "bridal",
+      categoryLabel: "Briddhi Look",
+      mediaType: "reel",
+      date: "Feb 5, 2025",
+      image: "assets/images/instagram/post-11-briddhi-look.jpg",
+      permalink: "https://www.instagram.com/moumita3804/reel/DFsUAO6yzUg/",
+      caption:
+        "Classic Bengali Briddhi pre-wedding ceremonial look with white-and-red silk saree draping, soft curls, and traditional mukut styling.",
+      tags: ["#briddhilook", "#bengalibridal", "#santiniketan"]
+    },
+    {
+      id: "ig-12",
+      title: "Voluminous Advance Layered Haircut",
+      category: "hair",
+      categoryLabel: "Haircut",
+      mediaType: "reel",
+      date: "Jan 29, 2025",
+      image: "assets/images/instagram/post-12-advance-haircut.jpg",
+      permalink: "https://www.instagram.com/moumita3804/reel/DFaOe7syb84/",
+      caption:
+        "Sleek, voluminous Advance Layered Haircut styled to perfection at Soundariya Ladies Beauty Parlour, Bolpur. Call 7908444383.",
+      tags: ["#advancehaircut", "#layers", "#bolpur"]
     }
   ],
 
   testimonials: [
     {
-      quote: "My gel manicure lasted over three weeks without a single chip, and the rose-milk pedicure felt like a mini vacation. Easily the cleanest, calmest salon in town.",
-      author: "Priyanka Chatterjee",
-      service: "Gel Manicure & Rose Pedicure",
+      quote:
+        "Moumita di made my Bengali bridal look beyond anything I imagined. The kalka art, base finish, and Banarasi draping stayed spotless all night long.",
+      author: "Anwesha Saha",
+      service: "Bengali Bridal Makeover · Google Reviewer",
       rating: 5
     },
     {
-      quote: "I walked in nervous about balayage and walked out obsessed. Moumita listened so carefully to what suits my skin tone, and every tool came straight out of a sealed sterile pouch.",
-      author: "Devika Malhotra",
-      service: "Balayage & Silk Blowout",
+      quote:
+        "Good service and such a clean, newly designed parlour right under Uttarayan Apartments on Santiniketan Road. Every visit feels relaxed and unhurried.",
+      author: "Arijit Ghosh",
+      service: "Verified Google Review · Bolpur",
       rating: 5
     },
     {
-      quote: "Booked the Pre-Bridal Sanctuary before my wedding—from the gua sha facial glow to the lash lift, the entire team made me feel pampered like family.",
-      author: "Shreya Bose",
-      service: "Pre-Bridal Sanctuary",
+      quote:
+        "Tried the Lotus Crystal Foot Spa and Butterfly layered haircut here — Moumita personally took care of the cut and explained every product used. Best ladies parlour in Bolpur!",
+      author: "Dippanita Ghosh",
+      service: "Crystal Foot Spa & Layered Cut",
       rating: 5
     }
   ],
 
   faqs: [
     {
-      question: "How do you maintain hygiene for manicure and pedicure instruments?",
-      answer: "Every stainless-steel tool is ultrasonically cleansed and medical-grade autoclave sterilized, then sealed in an individual sterile pouch opened right in front of you. Files, buffers, and waxing cartridges are strictly single-use."
+      question: "Where exactly is Soundariya Ladies Beauty Parlour located?",
+      answer:
+        "We are located under Uttarayan Apartments on Bolpur – Santiniketan Road, Darjipara, Surashree Pally, Bolpur, West Bengal 731204 (Plus Code: MM9Q+5M). Tap 'Directions' to open our exact pin on Google Maps."
     },
     {
-      question: "How long do gel manicures and nail extensions last?",
-      answer: "Our gel manicures and BIAB overlays typically last 3 to 4 weeks without lifting or dullness. Soft-gel and acrylic extensions last 3 to 5 weeks with an optional infill around week 3."
+      question: "What are your opening hours and weekly closing day?",
+      answer:
+        "We are open from 10:30 AM to 9:00 PM on Monday, Tuesday, Thursday, Friday, Saturday, and Sunday. Wednesday is our weekly off."
     },
     {
-      question: "Is this an exclusively women-only salon?",
-      answer: "Yes. Every suite—including our hair lounge, nail & pedicure sanctuary, facial rooms, and waxing cabins—is designed as a comfortable, private space exclusively for women, staffed by trained female specialists."
+      question: "Does Moumita Kundu personally handle bridal makeup and haircuts?",
+      answer:
+        "Yes! Moumita Kundu is the founder, owner, and main stylist at Soundariya Ladies Beauty Parlour & MK Makeup Studio. She personally leads bridal makeovers, engagement/Briddhi looks, advance haircuts, and hair treatments."
     },
     {
-      question: "Do I need an appointment or do you accept walk-ins?",
-      answer: "We welcome walk-ins whenever chairs are open, especially on weekday mornings. However, we recommend booking online or via WhatsApp—particularly for weekends, nail extensions, and facials."
+      question: "How do I enquire about bridal packages or book a slot?",
+      answer:
+        "Simply call or WhatsApp Moumita directly at 7908444383 (+91 79084 44383), or tap 'Book Visit' to send your preferred date, time, and occasion straight on WhatsApp for a personalized consultation."
     },
     {
-      question: "Can I book a bridal trial or custom pre-bridal package?",
-      answer: "Absolutely. We tailor pre-bridal timelines 2 to 6 weeks ahead of your wedding, combining hair spa, nail extensions, body polishing, and glowing facials. Simply note 'Bridal Inquiry' in our booking form or call us for a complimentary consultation."
+      question: "Which professional brands do you use for hair and skincare?",
+      answer:
+        "We use 100% authentic, salon-certified brands including L'Oréal Professionnel (Majirel), Schwarzkopf Professional (IGORA & BC Bonacure), Kérastase, O3+, Lotus Professional, Cetaphil, and 3TENX Plex."
     },
     {
-      question: "What is your rescheduling or cancellation policy?",
-      answer: "Plans change! We kindly ask for at least 4 hours' notice to reschedule or cancel your slot so another guest can enjoy that time. There are no rescheduling fees for regular appointments."
+      question: "Is this an exclusively women-only beauty parlour?",
+      answer:
+        "Yes. Soundariya Ladies Beauty Parlour is a private, hygienic, calm, women-only space where every woman can relax comfortably — from quick threading to a full pre-bridal day."
     }
   ]
 };

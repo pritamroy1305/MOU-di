@@ -288,7 +288,7 @@
   }
 
   // =========================================================================
-  // 6. Modern Latest Instagram Posts Carousel (@soundariya_2023)
+  // 6. Modern Latest Instagram Posts Carousel (@moumita3804)
   // =========================================================================
   function getFilteredIgPosts() {
     const posts = DATA.instagramPosts || [];

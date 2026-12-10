@@ -2,7 +2,7 @@
  * Soundariya Saloon — Bolpur, Santiniketan
  * Centralized editable content configuration.
  * Real Google Maps location & photos, Moumita Kundu owner profile,
- * services & packages (no prices displayed), and latest Instagram posts (@soundariya_2023).
+ * services & packages (no prices displayed), and latest Instagram posts (@moumita3804).
  */
 window.SALON_DATA = {
   brand: {
@@ -16,8 +16,8 @@ window.SALON_DATA = {
     phoneRaw: "7908444383",
     phoneHref: "+917908444383",
     whatsappNumber: "917908444383",
-    instagramHandle: "@soundariya_2023",
-    instagramUrl: "https://www.instagram.com/soundariya_2023/",
+    instagramHandle: "@moumita3804",
+    instagramUrl: "https://www.instagram.com/moumita3804/",
     muaHandle: "@moumita3804",
     muaUrl: "https://www.instagram.com/moumita3804/",
     facebookUrl: "https://www.facebook.com/profile.php?id=100078140336761&mibextid=ZbWKwL",
@@ -209,16 +209,16 @@ window.SALON_DATA = {
     }
   ],
 
-  // Real Instagram profile & latest 12 posts fetched from https://www.instagram.com/soundariya_2023/
+  // Real Instagram profile & latest 12 posts fetched from https://www.instagram.com/moumita3804/
   instagramProfile: {
-    handle: "@soundariya_2023",
+    handle: "@moumita3804",
     name: "SOUNDARIYA’S MAKEOVER",
     category: "MUA | Beauty Salon",
     location: "Santiniketan, Bolpur",
     postsCount: 109,
     followersCount: 122,
     avatar: "assets/images/instagram/profile.jpg",
-    url: "https://www.instagram.com/soundariya_2023/",
+    url: "https://www.instagram.com/moumita3804/",
     collabHandle: "@moumita3804"
   },
 
@@ -322,7 +322,7 @@ window.SALON_DATA = {
       mediaType: "carousel",
       date: "Mar 4, 2025",
       image: "assets/images/instagram/post-08-bengali-bride.jpg",
-      permalink: "https://www.instagram.com/soundariya_2023/p/DGxsZpmy84O/",
+      permalink: "https://www.instagram.com/moumita3804/",
       caption:
         "Timeless Bengali Bride in crimson Banarasi, delicate hand-painted chandan kalka art, shola mukut, and radiant long-wear bridal makeup.",
       tags: ["#bengalibride", "#bride", "#bolpurshantiniketan"]

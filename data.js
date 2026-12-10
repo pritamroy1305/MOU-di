@@ -1,5 +1,5 @@
 /**
- * Soundariya Ladies Beauty Parlour — Bolpur, Santiniketan
+ * Soundariya Saloon — Bolpur, Santiniketan
  * Centralized editable content configuration.
  * Real Google Maps location & photos, Moumita Kundu owner profile,
  * services & packages (no prices displayed), and latest Instagram posts (@soundariya_2023).
@@ -7,8 +7,8 @@
 window.SALON_DATA = {
   brand: {
     name: "Soundariya",
-    subtitle: "Ladies Beauty Parlour",
-    fullName: "Soundariya Ladies Beauty Parlour",
+    subtitle: "Saloon",
+    fullName: "Soundariya Saloon",
     studioName: "MK Makeup Studio",
     tagline: "Where Every Woman Feels Beautiful",
     city: "Bolpur, Santiniketan",
@@ -143,8 +143,8 @@ window.SALON_DATA = {
       id: "moumita",
       name: "Moumita Kundu",
       role: "Founder, Owner & Master Stylist",
-      studio: "Soundariya Ladies Beauty Parlour & MK Makeup Studio",
-      experience: "12+ Years Experience",
+      studio: "Soundariya Saloon & MK Makeup Studio",
+      experience: "6+ Years Experience",
       specialty: "Bengali & HD Bridal Makeup · Precision Haircuts · Skin & Hair Transformations",
       image: "assets/images/moumita-founder.jpg",
       avatarImage: "assets/images/moumita-avatar.jpg",
@@ -152,7 +152,7 @@ window.SALON_DATA = {
       quote:
         "True beauty never feels rushed — every woman who walks into Soundariya deserves personal attention, genuine care, and a look made just for her.",
       bio:
-        "As the founder, owner, and main stylist of Soundariya Ladies Beauty Parlour & MK Makeup Studio in Bolpur–Santiniketan, Moumita Kundu personally crafts and oversees every bridal makeover, advance haircut, hair repair ritual, and skincare session. Combining years of certified artistry with authentic brands like L'Oréal Professionnel, Schwarzkopf, O3+, and Lotus Professional, she has created a calm, modern, women-only sanctuary under Uttarayan Apartments.",
+        "As the founder, owner, and main stylist of Soundariya Saloon & MK Makeup Studio in Bolpur–Santiniketan, Moumita Kundu personally crafts and oversees every bridal makeover, advance haircut, hair repair ritual, and skincare session. Combining years of certified artistry with authentic brands like L'Oréal Professionnel, Schwarzkopf, O3+, and Lotus Professional, she has created a calm, modern, women-only sanctuary under Uttarayan Apartments.",
       highlights: [
         "Bengali & HD Bridal Makeup",
         "Wolf, Butterfly & Layered Cuts",
@@ -163,7 +163,7 @@ window.SALON_DATA = {
     }
   ],
 
-  // Real photos taken directly from Soundariya Ladies Beauty Parlour's Google Maps page
+  // Real photos taken directly from Soundariya Saloon's Google Maps page
   salonSpaces: [
     {
       src: "assets/images/google/storefront-moumita.jpg",
@@ -233,7 +233,7 @@ window.SALON_DATA = {
       image: "assets/images/instagram/post-01-foot-spa.jpg",
       permalink: "https://www.instagram.com/moumita3804/reel/DJ390smy1m3/",
       caption:
-        "Get a relaxing Foot Spa from Lotus Professional Crystal Spa at Soundariya Ladies Beauty Parlour, Santiniketan Road, Bolpur. Call 7908444383 to book.",
+        "Get a relaxing Foot Spa from Lotus Professional Crystal Spa at Soundariya Saloon, Santiniketan Road, Bolpur. Call 7908444383 to book.",
       tags: ["#footspa", "#pedicure", "#lotusprofessional"]
     },
     {
@@ -246,7 +246,7 @@ window.SALON_DATA = {
       image: "assets/images/instagram/post-02-wolf-haircut.jpg",
       permalink: "https://www.instagram.com/moumita3804/reel/DJb0T4xSR2T/",
       caption:
-        "Modern face-framing Wolf Haircut crafted at Soundariya Ladies Beauty Parlour, Santiniketan Road, Bolpur. Soft movement and effortless volume.",
+        "Modern face-framing Wolf Haircut crafted at Soundariya Saloon, Santiniketan Road, Bolpur. Soft movement and effortless volume.",
       tags: ["#wolfhaircut", "#layershaircut", "#santiniketan"]
     },
     {
@@ -259,7 +259,7 @@ window.SALON_DATA = {
       image: "assets/images/instagram/post-03-party-makeup.jpg",
       permalink: "https://www.instagram.com/moumita3804/p/DJZS4r-y2JZ/",
       caption:
-        "Party Makeup look paired with a teal Banarasi silk saree, soft curls, and luminous rose-berry lip by Moumita Kundu at Soundariya Ladies Beauty Parlour.",
+        "Party Makeup look paired with a teal Banarasi silk saree, soft curls, and luminous rose-berry lip by Moumita Kundu at Soundariya Saloon.",
       tags: ["#partymakeup", "#makeuplooks", "#bolpur"]
     },
     {
@@ -272,7 +272,7 @@ window.SALON_DATA = {
       image: "assets/images/instagram/post-04-butterfly-haircut.jpg",
       permalink: "https://www.instagram.com/moumita3804/reel/DJYeoEFyfxc/",
       caption:
-        "Feathered Butterfly & Layered Haircut with bouncy blow-dry finish at Soundariya Ladies Beauty Parlour, Bolpur – Santiniketan.",
+        "Feathered Butterfly & Layered Haircut with bouncy blow-dry finish at Soundariya Saloon, Bolpur – Santiniketan.",
       tags: ["#butterflyhaircut", "#layerhaircut", "#bolpur"]
     },
     {
@@ -298,7 +298,7 @@ window.SALON_DATA = {
       image: "assets/images/instagram/post-06-long-layers.jpg",
       permalink: "https://www.instagram.com/moumita3804/reel/DJBSK8sS2CI/",
       caption:
-        "Long Layers haircut styled with natural bounce while preserving length and shine — done at Soundariya Ladies Beauty Parlour.",
+        "Long Layers haircut styled with natural bounce while preserving length and shine — done at Soundariya Saloon.",
       tags: ["#longlayers", "#haircut", "#bolpursantiniketan"]
     },
     {
@@ -311,7 +311,7 @@ window.SALON_DATA = {
       image: "assets/images/instagram/post-07-plex-treatment.jpg",
       permalink: "https://www.instagram.com/moumita3804/reel/DI8z1rWyjFz/",
       caption:
-        "Silky, frizz-free, glass-shine hair transformation after our 3TENX Plex Repair Treatment at Soundariya Ladies Beauty Parlour.",
+        "Silky, frizz-free, glass-shine hair transformation after our 3TENX Plex Repair Treatment at Soundariya Saloon.",
       tags: ["#plextreatment", "#3tenx", "#haircare"]
     },
     {
@@ -350,7 +350,7 @@ window.SALON_DATA = {
       image: "assets/images/instagram/post-10-engagement-makeup.jpg",
       permalink: "https://www.instagram.com/moumita3804/p/DFzSWyVyuuS/",
       caption:
-        "Graceful Engagement Makeup with fresh jasmine florals, soft matte berry lip, and clean glowing base at Soundariya Ladies Beauty Parlour.",
+        "Graceful Engagement Makeup with fresh jasmine florals, soft matte berry lip, and clean glowing base at Soundariya Saloon.",
       tags: ["#engagementmakeup", "#bengalibrides", "#soundariya"]
     },
     {
@@ -376,7 +376,7 @@ window.SALON_DATA = {
       image: "assets/images/instagram/post-12-advance-haircut.jpg",
       permalink: "https://www.instagram.com/moumita3804/reel/DFaOe7syb84/",
       caption:
-        "Sleek, voluminous Advance Layered Haircut styled to perfection at Soundariya Ladies Beauty Parlour, Bolpur. Call 7908444383.",
+        "Sleek, voluminous Advance Layered Haircut styled to perfection at Soundariya Saloon, Bolpur. Call 7908444383.",
       tags: ["#advancehaircut", "#layers", "#bolpur"]
     }
   ],
@@ -407,7 +407,7 @@ window.SALON_DATA = {
 
   faqs: [
     {
-      question: "Where exactly is Soundariya Ladies Beauty Parlour located?",
+      question: "Where exactly is Soundariya Saloon located?",
       answer:
         "We are located under Uttarayan Apartments on Bolpur – Santiniketan Road, Darjipara, Surashree Pally, Bolpur, West Bengal 731204 (Plus Code: MM9Q+5M). Tap 'Directions' to open our exact pin on Google Maps."
     },
@@ -419,7 +419,7 @@ window.SALON_DATA = {
     {
       question: "Does Moumita Kundu personally handle bridal makeup and haircuts?",
       answer:
-        "Yes! Moumita Kundu is the founder, owner, and main stylist at Soundariya Ladies Beauty Parlour & MK Makeup Studio. She personally leads bridal makeovers, engagement/Briddhi looks, advance haircuts, and hair treatments."
+        "Yes! Moumita Kundu is the founder, owner, and main stylist at Soundariya Saloon & MK Makeup Studio. She personally leads bridal makeovers, engagement/Briddhi looks, advance haircuts, and hair treatments."
     },
     {
       question: "How do I enquire about bridal packages or book a slot?",
@@ -432,9 +432,9 @@ window.SALON_DATA = {
         "We use 100% authentic, salon-certified brands including L'Oréal Professionnel (Majirel), Schwarzkopf Professional (IGORA & BC Bonacure), Kérastase, O3+, Lotus Professional, Cetaphil, and 3TENX Plex."
     },
     {
-      question: "Is this an exclusively women-only beauty parlour?",
+      question: "Is this an exclusively women-only saloon?",
       answer:
-        "Yes. Soundariya Ladies Beauty Parlour is a private, hygienic, calm, women-only space where every woman can relax comfortably — from quick threading to a full pre-bridal day."
+        "Yes. Soundariya Saloon is a private, hygienic, calm, women-only space where every woman can relax comfortably — from quick threading to a full pre-bridal day."
     }
   ]
 };

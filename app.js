@@ -1,5 +1,5 @@
 /**
- * Soundariya Ladies Beauty Parlour — Bolpur, Santiniketan
+ * Soundariya Saloon — Bolpur, Santiniketan
  * Mobile-First Interactive UI:
  * Services Showcase (No Prices), Real Google Maps Salon Tour,
  * Curated Packages (No Prices), Moumita Kundu Founder Showcase,
